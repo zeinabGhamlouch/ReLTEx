@@ -1,0 +1,2420 @@
+{
+    "name": "environment",
+    "source": "original-taxonomy",
+    "children": [
+        {
+            "name": "climate",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "atmospheric conditions",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "climatic zone",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "equatorial zone",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "frigid zone",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "humid zone",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "subtropical zone",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "temperate zone",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "tropical zone",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Alpine zone",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Boreal zone",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Desert zone",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Glacial zone",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Mountainous zone",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "cloud cover",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "ice age",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "weather extremes",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "climate variability",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "weather patterns",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "climate change policy",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "adaptation to climate change",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "clean development mechanism",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "emission allowance",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "EU emission allowance",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "carbon market",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "emission offset",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "greenhouse gas credits",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "emission trading",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "EU Emissions Trading Scheme",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "and-trade",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "carbon offsetting",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "carbon credits",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "emission banking",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "greenhouse gas emissions trading",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "joint implementation",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "reduction of gas emissions",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "carbon capture technology",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "cap and trade",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "climate resilience planning",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "green infrastructure",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "sustainable land use",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "degradation of the environment",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "acid rain",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "climate change",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "global warming",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Eutrophication",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Sea level rise",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Ocean acidification",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Atmospheric pollution",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "corrosion",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "defoliation",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "deforestation",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "desertification",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "destruction of crops",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "disaster area",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "fire",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "man-made disaster",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "natural disaster",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "bad weather",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "drought",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "earthquake",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "tsunami",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "flood",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "wildfire",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "landslide",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "polluted area",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "sensitive area",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "toxic waste",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "soil contamination",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "ecosystem disruption",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "hazardous chemicals",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "biodiversity loss",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "environmental policy",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "EU environmental policy",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "area management",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "cost of pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "economic instrument for the environment",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "deposit on a polluting product",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "environmental tax",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "tradeable emission permit",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "carbon credit",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "green bond",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "pollution pricing",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "sustainable fund",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "environmental economics",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "environmental education",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "environmental impact",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "environmental indicator",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "environmental law",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "environmental liability",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "environmental standard",
+                            "source": "original-taxonomy",
+                            "children": [
+                                {
+                                    "name": "biological standard",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "standardization",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "compliance",
+                                    "source": "llm-generated",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "transboundary environmental law",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "environmental justice",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "green technology law",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "public participation in environmental decision making",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "regulatory framework for environmental protection",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "environmental monitoring",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "environmental research",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "environmental statistics",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Environmental modeling",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Ecosystem services research",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Sustainability assessment",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Environmental technology development",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Climate change mitigation",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "fight against wastage",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "management of resources",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "exploitation of resources",
+                            "source": "original-taxonomy",
+                            "children": [
+                                {
+                                    "name": "exploitation of the sea-bed",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "exploitation of forests",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "exploitation of minerals",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "exploitation of freshwater resources",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "exploitation of land",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "exploitation of atmospheric resources",
+                                    "source": "llm-generated",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "resource allocation",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "renewable resource management",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "carbon capture and storage",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "sustainable development planning",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "ecological restoration",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "quality of the environment",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "risk prevention",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "industrial hazard",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "natural hazard",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Emergency preparedness",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Food safety management",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Occupational health and safety",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Public health emergency response",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Environmental planning",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Environmental governance",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Environmental regulation",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Public participation in environmental policy",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Policy analysis and evaluation",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "environmental protection",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "coastal protection",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "conservation of resources",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "countryside conservation",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "fight against insects",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "fire protection",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "national city park",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "protected area",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "national park",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "nature reserve",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "marine sanctuary",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "historic site",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "wildlife corridor",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "cultural heritage site",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "ecological restoration area",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "protection of animal life",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "hunting regulations",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "protection of animals",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "reintroduction of captive species, wildlife corridors, animal rescue operations, animal welfare standards, biodiversity monitoring",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "protection of plant life",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "seismic monitoring",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "water protection",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "pest control",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "fungal disease management",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "soil conservation",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "disaster preparedness",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "industrial pollution control",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "land reclamation",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "sustainable agriculture",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "urban forestry",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "geophysical environment",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "arid zone",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "desert",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "estuary",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "island",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "lake",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "mountain",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "ocean",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "Atlantic Ocean",
+                            "source": "original-taxonomy",
+                            "children": [
+                                {
+                                    "name": "North Sea",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Caribbean Sea",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Gulf Stream",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Mediterranean Sea",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "North Atlantic",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "South Atlantic",
+                                    "source": "llm-generated",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Gulf",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Moraine",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Tectonic",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "plain",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "polar region",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "Antarctica",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "tundra",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "permafrost",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "icecap",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "sea",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "Mediterranean Sea",
+                            "source": "original-taxonomy",
+                            "children": [
+                                {
+                                    "name": "Aegean Sea",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Adriatic Sea",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Black Sea",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Ionian Sea",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Red Sea",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Tyrrhenian Sea",
+                                    "source": "llm-generated",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Fjord",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Gulf",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Lagoon",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Strait",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "watercourse",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "tundra",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "fjord",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "swamp",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "basin",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "canyon",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "natural resources",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "energy resources",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "plant resources",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "renewable resources",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "water resources",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "mineral resources",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "metals",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "geochemical cycles",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "mining",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "rock formations",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "nuisance",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "dangerous substance",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "carcinogenic substance",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "toxic substance",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "hazardous waste",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "radioactive material",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "flammable liquid",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "electromagnetic interference",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "non-ionising radiation",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Electromagnetic wave",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Radio frequency interference",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Microwaves",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Infrared radiation",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Optical emission",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "mechanical vibration",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "noise",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "noise level",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Acoustic hum",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Background noise",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Environmental sound",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Radio frequency interference",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Sonic boom",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "pollutant",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "atmospheric pollutant",
+                            "source": "original-taxonomy",
+                            "children": [
+                                {
+                                    "name": "stratospheric pollutant",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "carbon monoxide",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "nitrogen dioxide",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "particulate matter",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "sulfur dioxide",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "volatile organic compounds",
+                                    "source": "llm-generated",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "petroleum spill",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "radioactive waste",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "soil contaminant",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "toxic chemical",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "waste oil",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "thermal discharge",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "litter",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "hazardous material",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "unwanted byproduct",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "interference signal",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "disorderly conduct",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "physical environment",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "aquatic environment",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "marine environment",
+                            "source": "original-taxonomy",
+                            "children": [
+                                {
+                                    "name": "sea-bed",
+                                    "source": "original-taxonomy",
+                                    "children": [
+                                        {
+                                            "name": "continental shelf",
+                                            "source": "original-taxonomy",
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "inshore grounds",
+                                            "source": "original-taxonomy",
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "benthic area",
+                                            "source": "llm-generated",
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "coastal plain",
+                                            "source": "llm-generated",
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "sea trench",
+                                            "source": "llm-generated",
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "seafloor slope",
+                                            "source": "llm-generated",
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "coral reef",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "estuary",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "kelp forest",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "mangrove swamp",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "reef",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "sponge garden",
+                                    "source": "llm-generated",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "water",
+                            "source": "original-taxonomy",
+                            "children": [
+                                {
+                                    "name": "bathing water",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "drinking water",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "freshwater",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "groundwater",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "ice",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "percolation water",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "saltwater",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "stagnant water",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "surface water",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "mineral water",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "boiling water",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "turbidity water",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "waste water",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "evaporation water",
+                                    "source": "llm-generated",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "terrestrial environment",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "freshwater",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "salty",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "turbid",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "atmosphere",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "ozone",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "aerosol",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "cloud",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "dust",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "fog",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "haze",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "biosphere",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "biodiversity",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "geological record",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "biogeochemical cycle",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "ecosystem services",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "population dynamics",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "phylogenetic diversity",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "ecological balance",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "ecosystem",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "biotope",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "marine ecosystem",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "terrestrial ecosystem",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "forest ecosystem",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "grassland ecosystem",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "wetland ecosystem",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "cave ecosystem",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "coral reef ecosystem",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "terrestrial environment",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "land use",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "soil quality",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "solid waste management",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "urban planning",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "pollution",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "acidification",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "atmospheric pollution",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "greenhouse effect",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Particulate pollution",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Toxic air pollution",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Urban heat island effect",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Air transport pollution",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Fugitive emissions",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "biodiversity",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "chemical pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "coastal pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "food contamination",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "industrial pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "local pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "metal pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "motor vehicle pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "noise pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "oil pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "organic pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "pollution from agricultural sources",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "pollution from ships",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "radioactive pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "soil pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "stratospheric pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "thermal pollution",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "water pollution",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "marine pollution",
+                            "source": "original-taxonomy",
+                            "children": [
+                                {
+                                    "name": "pollution from land-based sources",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "plastic pollution",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "oil spills",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "toxic waste dumping",
+                                    "source": "llm-generated",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "desalination",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "hydroelectric pollution",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "irrigation contamination",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "nutrient pollution",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "persistence pollution",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "toxic waste",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "medical pollution",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "pharmaceutical pollution",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "biological pollution",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "pollution control measures",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "decontamination",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "noise protection",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "non-polluting vehicle",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "polluter pays principle",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "pollution control",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "degree of pollution",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Emissions regulation",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Waste management",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Environmental impact assessment",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Pollution abatement technology",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "prevention of pollution",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "biodegradability",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Recycling",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Waste management",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Materials selection",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "End-of-life design",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Biofiltration",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Chemical treatment",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Monitoring of emissions",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Occupational health monitoring",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Air quality assessment",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "waste",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "agricultural waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "chemical waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "domestic waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "electronic waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "export of waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "hazardous waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "hospital waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "industrial waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "metal waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "non-recoverable waste",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "radioactive waste",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "radioactive effluent",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Geological disposal",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "level radioactive waste",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Reprocessing plant residues",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Spent nuclear fuel",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Transuranic waste",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "sewage sludge",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "unauthorised dumping",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "used oil",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "wastewater",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "Biohazardous waste",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Construction waste",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Medical waste",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Mining waste",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "Plastic waste",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "waste management",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "storage of waste",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "underground storage of waste",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "ground storage of waste",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "landfill storage of waste",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "incineration storage of waste",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "waste processing facility",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "wetland storage of waste",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "waste disposal",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "dumping of waste",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "waste incineration",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "Waste burial",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Leachate management",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Sludge treatment",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Hazardous waste disposal",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Spent fuel storage",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "waste recycling",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "transportation of waste",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "regulation and policy of waste management",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "sustainability in waste management practices",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "evaluation of waste management effectiveness",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "waste minimization strategies",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "water management",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "use of water",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "aquifer management",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "hydroelectric power",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "irrigation system design",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "river basin management",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "water quality monitoring",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "name": "wildlife",
+            "source": "original-taxonomy",
+            "children": [
+                {
+                    "name": "animal life",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "wild mammal",
+                            "source": "original-taxonomy",
+                            "children": [
+                                {
+                                    "name": "fur-bearing animal",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "marine mammal",
+                                    "source": "original-taxonomy",
+                                    "children": [
+                                        {
+                                            "name": "whale",
+                                            "source": "original-taxonomy",
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "otter",
+                                            "source": "llm-generated",
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "walrus",
+                                            "source": "llm-generated",
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "manatee",
+                                            "source": "llm-generated",
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "monkey",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "rodent",
+                                    "source": "original-taxonomy",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Insectivore",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Lagomorph",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Opossum",
+                                    "source": "llm-generated",
+                                    "children": []
+                                },
+                                {
+                                    "name": "Primate",
+                                    "source": "llm-generated",
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Reptile",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Amphibian",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "Fish",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "marine life",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "plant life",
+                    "source": "original-taxonomy",
+                    "children": [
+                        {
+                            "name": "harmful plant",
+                            "source": "original-taxonomy",
+                            "children": []
+                        },
+                        {
+                            "name": "medicinal plant",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "agricultural product",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "ornamental plant",
+                            "source": "llm-generated",
+                            "children": []
+                        },
+                        {
+                            "name": "phytoplankton",
+                            "source": "llm-generated",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "protected species",
+                    "source": "original-taxonomy",
+                    "children": []
+                },
+                {
+                    "name": "ecosystem services",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "conservation biology",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "zoological research",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "wildlife ecology",
+                    "source": "llm-generated",
+                    "children": []
+                },
+                {
+                    "name": "biodiversity conservation",
+                    "source": "llm-generated",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}
