@@ -1,0 +1,261 @@
+Baltic Sea	Atlantic Ocean
+English Channel	Atlantic Ocean
+Irish Sea	Atlantic Ocean
+North Sea	Atlantic Ocean
+Norwegian Sea	Atlantic Ocean
+Adriatic Sea	Mediterranean Sea
+Aegean Sea	Mediterranean Sea
+Ionian Sea	Mediterranean Sea
+Ligurian Sea	Mediterranean Sea
+Tyrrhenian Sea	Mediterranean Sea
+bird	animal life
+insect	animal life
+reptile	animal life
+wild mammal	animal life
+marine environment	aquatic environment
+water	aquatic environment
+ozone	atmosphere
+combustion gases	atmospheric pollutant
+dust	atmospheric pollutant
+greenhouse gas	atmospheric pollutant
+stratospheric pollutant	atmospheric pollutant
+greenhouse effect	atmospheric pollution
+biodiversity	biosphere
+atmospheric conditions	climate
+climatic zone	climate
+global warming	climate change
+adaptation to climate change	climate change policy
+clean development mechanism	climate change policy
+emission allowance	climate change policy
+emission trading	climate change policy
+joint implementation	climate change policy
+reduction of gas emissions	climate change policy
+equatorial zone	climatic zone
+frigid zone	climatic zone
+humid zone	climatic zone
+subtropical zone	climatic zone
+temperate zone	climatic zone
+tropical zone	climatic zone
+carcinogenic substance	dangerous substance
+inflammable product	dangerous substance
+toxic substance	dangerous substance
+acid rain	degradation of the environment
+climate change	degradation of the environment
+corrosion	degradation of the environment
+defoliation	degradation of the environment
+deforestation	degradation of the environment
+desertification	degradation of the environment
+destruction of crops	degradation of the environment
+disaster area	degradation of the environment
+fire	degradation of the environment
+man-made disaster	degradation of the environment
+natural disaster	degradation of the environment
+polluted area	degradation of the environment
+sensitive area	degradation of the environment
+deposit on a polluting product	economic instrument for the environment
+environmental tax	economic instrument for the environment
+tradeable emission permit	economic instrument for the environment
+biotope	ecosystem
+marine ecosystem	ecosystem
+terrestrial ecosystem	ecosystem
+non-ionising radiation	electromagnetic interference
+EU emission allowance	emission allowance
+EU Emissions Trading Scheme	emission trading
+climate	environment
+climate change policy	environment
+degradation of the environment	environment
+environmental policy	environment
+environmental protection	environment
+geophysical environment	environment
+natural resources	environment
+nuisance	environment
+physical environment	environment
+pollution	environment
+pollution control measures	environment
+waste	environment
+waste management	environment
+water management	environment
+wildlife	environment
+environmental liability	environmental law
+environmental standard	environmental law
+EU environmental policy	environmental policy
+area management	environmental policy
+cost of pollution	environmental policy
+economic instrument for the environment	environmental policy
+environmental economics	environmental policy
+environmental education	environmental policy
+environmental impact	environmental policy
+environmental indicator	environmental policy
+environmental law	environmental policy
+environmental monitoring	environmental policy
+environmental research	environmental policy
+fight against wastage	environmental policy
+management of resources	environmental policy
+quality of the environment	environmental policy
+risk prevention	environmental policy
+coastal protection	environmental protection
+conservation of resources	environmental protection
+countryside conservation	environmental protection
+fight against insects	environmental protection
+fire protection	environmental protection
+national city park	environmental protection
+protected area	environmental protection
+protection of animal life	environmental protection
+protection of plant life	environmental protection
+environmental statistics	environmental research
+biological standard	environmental standard
+exhaustion of resources	exploitation of resources
+exploitation of the sea-bed	exploitation of resources
+exploitation of the seas	exploitation of resources
+over-exploitation of resources	exploitation of resources
+arid zone	geophysical environment
+desert	geophysical environment
+estuary	geophysical environment
+island	geophysical environment
+lake	geophysical environment
+mountain	geophysical environment
+ocean	geophysical environment
+plain	geophysical environment
+polar region	geophysical environment
+sea	geophysical environment
+watercourse	geophysical environment
+evaluation of resources	management of resources
+exploitation of resources	management of resources
+replacement of resources	management of resources
+littoral	marine environment
+sea-bed	marine environment
+dolphin	marine mammal
+seal	marine mammal
+whale	marine mammal
+pollution from land-based sources	marine pollution
+agricultural disaster	natural disaster
+bad weather	natural disaster
+cyclone	natural disaster
+drought	natural disaster
+earthquake	natural disaster
+erosion	natural disaster
+flood	natural disaster
+volcanic eruption	natural disaster
+animal resources	natural resources
+energy resources	natural resources
+mineral resources	natural resources
+plant resources	natural resources
+renewable resources	natural resources
+resources of the sea	natural resources
+soil resources	natural resources
+underwater mineral resources	natural resources
+water resources	natural resources
+noise level	noise
+dangerous substance	nuisance
+electromagnetic interference	nuisance
+mechanical vibration	nuisance
+noise	nuisance
+pollutant	nuisance
+thermal discharge	nuisance
+Antarctic Ocean	ocean
+Arctic Ocean	ocean
+Atlantic Ocean	ocean
+Indian Ocean	ocean
+Pacific Ocean	ocean
+aquatic environment	physical environment
+atmosphere	physical environment
+biosphere	physical environment
+ecological balance	physical environment
+ecosystem	physical environment
+harmful plant	plant life
+Antarctica	polar region
+Arctic	polar region
+atmospheric pollutant	pollutant
+pesticide residue	pollutant
+water pollutant	pollutant
+acidification	pollution
+atmospheric pollution	pollution
+biodiversity	pollution
+chemical pollution	pollution
+coastal pollution	pollution
+food contamination	pollution
+industrial pollution	pollution
+local pollution	pollution
+metal pollution	pollution
+motor vehicle pollution	pollution
+noise pollution	pollution
+oil pollution	pollution
+organic pollution	pollution
+pollution from agricultural sources	pollution
+pollution from ships	pollution
+radioactive pollution	pollution
+soil pollution	pollution
+stratospheric pollution	pollution
+thermal pollution	pollution
+water pollution	pollution
+degree of pollution	pollution control
+decontamination	pollution control measures
+noise protection	pollution control measures
+non-polluting vehicle	pollution control measures
+polluter pays principle	pollution control measures
+pollution control	pollution control measures
+prevention of pollution	pollution control measures
+anti-pollution device	prevention of pollution
+biodegradability	prevention of pollution
+national park	protected area
+nature reserve	protected area
+hunting regulations	protection of animal life
+protection of animals	protection of animal life
+seismic monitoring	protection of plant life
+water protection	protection of plant life
+radioactive effluent	radioactive waste
+industrial hazard	risk prevention
+natural hazard	risk prevention
+Black Sea	sea
+Caspian Sea	sea
+Mediterranean Sea	sea
+Red Sea	sea
+continental shelf	sea-bed
+inshore grounds	sea-bed
+underground storage of waste	storage of waste
+agricultural waste	waste
+chemical waste	waste
+domestic waste	waste
+electronic waste	waste
+export of waste	waste
+hazardous waste	waste
+hospital waste	waste
+industrial waste	waste
+metal waste	waste
+non-recoverable waste	waste
+radioactive waste	waste
+sewage sludge	waste
+unauthorised dumping	waste
+used oil	waste
+wastewater	waste
+dumping of waste	waste disposal
+waste incineration	waste disposal
+storage of waste	waste management
+waste disposal	waste management
+waste recycling	waste management
+bathing water	water
+drinking water	water
+freshwater	water
+groundwater	water
+ice	water
+percolation water	water
+saltwater	water
+stagnant water	water
+surface water	water
+use of water	water management
+eutrophication	water pollution
+marine pollution	water pollution
+pollution of waterways	water pollution
+Chiroptera	wild mammal
+bear	wild mammal
+fur-bearing animal	wild mammal
+lynx	wild mammal
+marine mammal	wild mammal
+marsupial	wild mammal
+monkey	wild mammal
+rodent	wild mammal
+wolf	wild mammal
+animal life	wildlife
+marine life	wildlife
+plant life	wildlife
+protected species	wildlife
