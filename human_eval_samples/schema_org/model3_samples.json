@@ -1,0 +1,835 @@
+[
+    {
+        "parent": "NonprofitType",
+        "path_to_parent": "Thing > Intangible > Enumeration > NonprofitType",
+        "original_existing_children": [
+            "UKNonprofitType"
+        ],
+        "hidden_gold_children": [
+            "NLNonprofitType",
+            "USNonprofitType"
+        ],
+        "generated_accepted_children": [
+            "AustralianNonprofitType",
+            "CanadianNonprofitType",
+            "USNonprofitType",
+            "GermanNonprofitType",
+            "FrenchNonprofitType"
+        ]
+    },
+    {
+        "parent": "MedicalTherapy",
+        "path_to_parent": "Thing > MedicalEntity > MedicalProcedure > TherapeuticProcedure > MedicalTherapy",
+        "original_existing_children": [
+            "PalliativeProcedure"
+        ],
+        "hidden_gold_children": [
+            "OccupationalTherapy",
+            "PhysicalTherapy",
+            "RadiationTherapy",
+            "RespiratoryTherapy"
+        ],
+        "generated_accepted_children": [
+            "Chemotherapy",
+            "RadiationTherapy",
+            "Physiotherapy",
+            "DrugTherapy"
+        ]
+    },
+    {
+        "parent": "AddAction",
+        "path_to_parent": "Thing > Action > UpdateAction > AddAction",
+        "original_existing_children": [
+            "InsertAction"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "RearrangeOrderAction",
+            "UpdateReferenceAction",
+            "RemoveDuplicateAction",
+            "AppendSequenceAction"
+        ]
+    },
+    {
+        "parent": "BodyOfWater",
+        "path_to_parent": "Thing > Place > Landform > BodyOfWater",
+        "original_existing_children": [
+            "LakeBodyOfWater",
+            "Reservoir",
+            "Waterfall"
+        ],
+        "hidden_gold_children": [
+            "Canal",
+            "OceanBodyOfWater",
+            "Pond",
+            "RiverBodyOfWater",
+            "SeaBodyOfWater"
+        ],
+        "generated_accepted_children": [
+            "Stream",
+            "River",
+            "Sea",
+            "Ocean",
+            "Bay"
+        ]
+    },
+    {
+        "parent": "MedicalStudy",
+        "path_to_parent": "Thing > MedicalEntity > MedicalStudy",
+        "original_existing_children": [
+            "MedicalTrial"
+        ],
+        "hidden_gold_children": [
+            "MedicalObservationalStudy"
+        ],
+        "generated_accepted_children": [
+            "RandomizedControlledTrial",
+            "ClinicalStudy",
+            "ObservationalStudy",
+            "MedicalCaseReport",
+            "SystematicReview"
+        ]
+    },
+    {
+        "parent": "QuantitativeValue",
+        "path_to_parent": "Thing > Intangible > StructuredValue > QuantitativeValue",
+        "original_existing_children": [
+            "Observation"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Median",
+            "Average",
+            "Range",
+            "StandardDeviation",
+            "Measurement"
+        ]
+    },
+    {
+        "parent": "MedicalEntity",
+        "path_to_parent": "Thing > MedicalEntity",
+        "original_existing_children": [
+            "AnatomicalStructure",
+            "AnatomicalSystem",
+            "DrugClass",
+            "DrugCost",
+            "LifestyleModification",
+            "MedicalCause",
+            "MedicalCondition",
+            "MedicalContraindication",
+            "MedicalDevice",
+            "MedicalGuideline",
+            "MedicalIndication",
+            "MedicalIntangible",
+            "MedicalProcedure",
+            "MedicalRiskEstimator",
+            "MedicalRiskFactor",
+            "MedicalStudy",
+            "MedicalTest",
+            "Substance",
+            "SuperficialAnatomy"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "MedicalPrognosis",
+            "MedicalHistory",
+            "MedicalPrescription",
+            "MedicalDiagnosis",
+            "MedicalSymptom"
+        ]
+    },
+    {
+        "parent": "Physician",
+        "path_to_parent": "Thing > Organization > LocalBusiness > MedicalBusiness > Physician",
+        "original_existing_children": [
+            "IndividualPhysician"
+        ],
+        "hidden_gold_children": [
+            "PhysiciansOffice"
+        ],
+        "generated_accepted_children": [
+            "Pediatrician",
+            "Dermatologist",
+            "Cardiologist",
+            "Geriatrician",
+            "Oncologist"
+        ]
+    },
+    {
+        "parent": "SportsActivityLocation",
+        "path_to_parent": "Thing > Organization > LocalBusiness > SportsActivityLocation",
+        "original_existing_children": [
+            "BowlingAlley",
+            "ExerciseGym",
+            "GolfCourse",
+            "HealthClub",
+            "PublicSwimmingPool",
+            "SkiResort",
+            "SportsClub",
+            "StadiumOrArena",
+            "TennisComplex"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "ArcheryRange",
+            "BasketballCourt",
+            "IceRink",
+            "SkatePark",
+            "BeachVolleyballCourt"
+        ]
+    },
+    {
+        "parent": "HealthAndBeautyBusiness",
+        "path_to_parent": "Thing > Organization > LocalBusiness > HealthAndBeautyBusiness",
+        "original_existing_children": [
+            "BeautySalon",
+            "DaySpa",
+            "HairSalon",
+            "HealthClub",
+            "NailSalon",
+            "TattooParlor"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "DentalClinic",
+            "MassageTherapyClinic",
+            "FitnessCenter",
+            "PlasticSurgeryCenter",
+            "OptometryOffice"
+        ]
+    },
+    {
+        "parent": "SoftwareApplication",
+        "path_to_parent": "Thing > CreativeWork > SoftwareApplication",
+        "original_existing_children": [
+            "VideoGame"
+        ],
+        "hidden_gold_children": [
+            "MobileApplication",
+            "WebApplication"
+        ],
+        "generated_accepted_children": [
+            "WebApplication",
+            "SimulationSoftware",
+            "MobileApplication",
+            "ServerApplication",
+            "DesktopApplication"
+        ]
+    },
+    {
+        "parent": "MedicalClinic",
+        "path_to_parent": "Thing > Organization > LocalBusiness > MedicalBusiness > MedicalClinic",
+        "original_existing_children": [
+            "CovidTestingFacility"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "UrologyClinic",
+            "OrthopedicsClinic",
+            "DermatologyClinic",
+            "PediatricsClinic",
+            "MentalHealthClinic"
+        ]
+    },
+    {
+        "parent": "PerformingGroup",
+        "path_to_parent": "Thing > Organization > PerformingGroup",
+        "original_existing_children": [
+            "DanceGroup"
+        ],
+        "hidden_gold_children": [
+            "MusicGroup",
+            "TheaterGroup"
+        ],
+        "generated_accepted_children": [
+            "DanceTroup",
+            "MusicBand",
+            "OperaCompany",
+            "TheatreCompany",
+            "ComedyTroupe"
+        ]
+    },
+    {
+        "parent": "Episode",
+        "path_to_parent": "Thing > CreativeWork > Episode",
+        "original_existing_children": [
+            "PodcastEpisode",
+            "RadioEpisode",
+            "TVEpisode"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "AudioDramaEpisode",
+            "GameShowEpisode",
+            "AnimationEpisode",
+            "WebSeriesEpisode",
+            "DocumentaryEpisode"
+        ]
+    },
+    {
+        "parent": "NewsArticle",
+        "path_to_parent": "Thing > CreativeWork > Article > NewsArticle",
+        "original_existing_children": [
+            "BackgroundNewsArticle",
+            "ReviewNewsArticle"
+        ],
+        "hidden_gold_children": [
+            "AnalysisNewsArticle",
+            "AskPublicNewsArticle",
+            "OpinionNewsArticle",
+            "ReportageNewsArticle"
+        ],
+        "generated_accepted_children": [
+            "PoliticsNewsArticle",
+            "BusinessNewsArticle",
+            "OpinionNewsArticle",
+            "SportsNewsArticle",
+            "EntertainmentNewsArticle"
+        ]
+    },
+    {
+        "parent": "StatusEnumeration",
+        "path_to_parent": "Thing > Intangible > Enumeration > StatusEnumeration",
+        "original_existing_children": [
+            "GameServerStatus",
+            "LegalForceStatus",
+            "ReservationStatusType"
+        ],
+        "hidden_gold_children": [
+            "ActionStatusType",
+            "EventStatusType",
+            "OrderStatus",
+            "PaymentStatusType"
+        ],
+        "generated_accepted_children": [
+            "BuildingStatus",
+            "ContractStatus",
+            "PaymentStatus",
+            "DeviceStatus",
+            "ErrorStatus"
+        ]
+    },
+    {
+        "parent": "Room",
+        "path_to_parent": "Thing > Place > Accommodation > Room",
+        "original_existing_children": [
+            "MeetingRoom"
+        ],
+        "hidden_gold_children": [
+            "HotelRoom"
+        ],
+        "generated_accepted_children": [
+            "Kitchen",
+            "LivingRoom",
+            "Bathroom",
+            "DiningRoom",
+            "Bedroom"
+        ]
+    },
+    {
+        "parent": "MediaGallery",
+        "path_to_parent": "Thing > CreativeWork > WebPage > CollectionPage > MediaGallery",
+        "original_existing_children": [
+            "ImageGallery"
+        ],
+        "hidden_gold_children": [
+            "VideoGallery"
+        ],
+        "generated_accepted_children": [
+            "AudioGallery",
+            "VideoGallery",
+            "SlideshowGallery",
+            "VirtualRealityGallery",
+            "InteractiveGallery"
+        ]
+    },
+    {
+        "parent": "LoanOrCredit",
+        "path_to_parent": "Thing > Intangible > Service > FinancialProduct > LoanOrCredit",
+        "original_existing_children": [
+            "CreditCard"
+        ],
+        "hidden_gold_children": [
+            "MortgageLoan"
+        ],
+        "generated_accepted_children": [
+            "MortgageLoan",
+            "StudentLoan",
+            "BusinessLoan",
+            "PersonalLoan",
+            "AutoLoan"
+        ]
+    },
+    {
+        "parent": "CreativeWorkSeason",
+        "path_to_parent": "Thing > CreativeWork > CreativeWorkSeason",
+        "original_existing_children": [
+            "PodcastSeason",
+            "RadioSeason",
+            "TVSeason"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "AnimationSeason",
+            "MovieSeason",
+            "TheaterSeason",
+            "DocumentarySeries",
+            "MusicSeason"
+        ]
+    },
+    {
+        "parent": "Enumeration",
+        "path_to_parent": "Thing > Intangible > Enumeration",
+        "original_existing_children": [
+            "AdultOrientedEnumeration",
+            "BoardingPolicyType",
+            "BookFormatType",
+            "BusinessEntityType",
+            "BusinessFunction",
+            "CarUsageType",
+            "CertificationStatusEnumeration",
+            "ContactPointOption",
+            "DayOfWeek",
+            "DeliveryMethod",
+            "DigitalDocumentPermissionType",
+            "DigitalPlatformEnumeration",
+            "EnergyEfficiencyEnumeration",
+            "EventAttendanceModeEnumeration",
+            "GameAvailabilityEnumeration",
+            "GamePlayMode",
+            "GenderType",
+            "GovernmentBenefitsType",
+            "HealthAspectEnumeration",
+            "ItemAvailability",
+            "ItemListOrderType",
+            "LegalValueLevel",
+            "MapCategoryType",
+            "MeasurementMethodEnum",
+            "MeasurementTypeEnumeration",
+            "MediaEnumeration",
+            "MediaManipulationRatingEnumeration",
+            "MedicalEnumeration",
+            "MerchantReturnEnumeration",
+            "MusicAlbumProductionType",
+            "MusicAlbumReleaseType",
+            "MusicReleaseFormatType",
+            "NonprofitType",
+            "OfferItemCondition",
+            "PaymentMethodType",
+            "PhysicalActivityCategory",
+            "PriceComponentTypeEnumeration",
+            "PriceTypeEnumeration",
+            "ProductReturnEnumeration",
+            "QualitativeValue",
+            "RefundTypeEnumeration",
+            "RestrictedDiet",
+            "ReturnFeesEnumeration",
+            "ReturnLabelSourceEnumeration",
+            "ReturnMethodEnumeration",
+            "RsvpResponseType",
+            "SizeGroupEnumeration",
+            "SizeSystemEnumeration",
+            "Specialty",
+            "StatusEnumeration",
+            "TierBenefitEnumeration",
+            "WarrantyScope"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "TechnicalSpecificationEnumeration",
+            "EmotionalContentRatingEnumeration",
+            "GeographicalRegionEnumeration",
+            "AgeRangeEnumeration",
+            "LanguageTypeEnumeration"
+        ]
+    },
+    {
+        "parent": "MedicalGuideline",
+        "path_to_parent": "Thing > MedicalEntity > MedicalGuideline",
+        "original_existing_children": [
+            "MedicalGuidelineContraindication"
+        ],
+        "hidden_gold_children": [
+            "MedicalGuidelineRecommendation"
+        ],
+        "generated_accepted_children": [
+            "MedicalGuidelineIndication",
+            "MedicalGuidelineDosage",
+            "MedicalGuidelineSideEffect",
+            "MedicalGuidelineMonitoring"
+        ]
+    },
+    {
+        "parent": "Quantity",
+        "path_to_parent": "Thing > Intangible > Quantity",
+        "original_existing_children": [
+            "Energy"
+        ],
+        "hidden_gold_children": [
+            "Distance",
+            "Duration",
+            "Mass"
+        ],
+        "generated_accepted_children": [
+            "Power",
+            "Area",
+            "Speed",
+            "Volume",
+            "Time",
+            "Mass"
+        ]
+    },
+    {
+        "parent": "Intangible",
+        "path_to_parent": "Thing > Intangible",
+        "original_existing_children": [
+            "ActionAccessSpecification",
+            "AlignmentObject",
+            "Audience",
+            "BedDetails",
+            "Brand",
+            "BroadcastChannel",
+            "BroadcastFrequencySpecification",
+            "Class",
+            "ComputerLanguage",
+            "ConstraintNode",
+            "DataFeedItem",
+            "DefinedTerm",
+            "Demand",
+            "DigitalDocumentPermission",
+            "EducationalOccupationalProgram",
+            "EnergyConsumptionDetails",
+            "EntryPoint",
+            "Enumeration",
+            "FloorPlan",
+            "GameServer",
+            "GeospatialGeometry",
+            "Grant",
+            "HealthInsurancePlan",
+            "HealthPlanCostSharingSpecification",
+            "HealthPlanFormulary",
+            "HealthPlanNetwork",
+            "Invoice",
+            "ItemList",
+            "JobPosting",
+            "Language",
+            "ListItem",
+            "MediaSubscription",
+            "MemberProgram",
+            "MemberProgramTier",
+            "MenuItem",
+            "MerchantReturnPolicy",
+            "MerchantReturnPolicySeasonalOverride",
+            "Occupation",
+            "OccupationalExperienceRequirements",
+            "Offer",
+            "Order",
+            "OrderItem",
+            "ParcelDelivery",
+            "PaymentMethod",
+            "Permit",
+            "ProductReturnPolicy",
+            "ProgramMembership",
+            "Property",
+            "PropertyValueSpecification",
+            "Quantity",
+            "Rating",
+            "Reservation",
+            "Role",
+            "Schedule",
+            "Seat",
+            "Series",
+            "Service",
+            "ServiceChannel",
+            "SpeakableSpecification",
+            "StatisticalPopulation",
+            "StructuredValue",
+            "Ticket",
+            "Trip",
+            "VirtualLocation"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "License",
+            "IntellectualProperty",
+            "Patent",
+            "KnowledgeBase",
+            "IntangibleAsset"
+        ]
+    },
+    {
+        "parent": "CommunicateAction",
+        "path_to_parent": "Thing > Action > InteractAction > CommunicateAction",
+        "original_existing_children": [
+            "CheckOutAction",
+            "CommentAction",
+            "InformAction"
+        ],
+        "hidden_gold_children": [
+            "AskAction",
+            "CheckInAction",
+            "InviteAction",
+            "ReplyAction",
+            "ShareAction"
+        ],
+        "generated_accepted_children": [
+            "ApologizeAction",
+            "InviteAction",
+            "NegotiateAction",
+            "AcknowledgeAction",
+            "GreetAction"
+        ]
+    },
+    {
+        "parent": "Offer",
+        "path_to_parent": "Thing > Intangible > Offer",
+        "original_existing_children": [
+            "OfferForLease"
+        ],
+        "hidden_gold_children": [
+            "AggregateOffer",
+            "OfferForPurchase"
+        ],
+        "generated_accepted_children": [
+            "DonationOffer",
+            "ServiceOffer",
+            "OfferForSale",
+            "LicenseOffer",
+            "OfferForHire"
+        ]
+    },
+    {
+        "parent": "GovernmentOffice",
+        "path_to_parent": "Thing > Place > LocalBusiness > GovernmentOffice",
+        "original_existing_children": [
+            "PostOffice"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "TaxOffice",
+            "FireDepartment",
+            "PoliceStation",
+            "CourtHouse",
+            "CityHall"
+        ]
+    },
+    {
+        "parent": "PhysicalActivity",
+        "path_to_parent": "Thing > MedicalEntity > LifestyleModification > PhysicalActivity",
+        "original_existing_children": [
+            "ExercisePlan"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "AerobicsClass",
+            "DanceRoutine",
+            "SwimmingLap",
+            "YogaSession",
+            "StretchingExercise"
+        ]
+    },
+    {
+        "parent": "LegalService",
+        "path_to_parent": "Thing > Organization > LocalBusiness > LegalService",
+        "original_existing_children": [
+            "Notary"
+        ],
+        "hidden_gold_children": [
+            "Attorney"
+        ],
+        "generated_accepted_children": [
+            "ImmigrationService",
+            "Lawyer",
+            "Barrister",
+            "MediationService",
+            "Paralegal"
+        ]
+    },
+    {
+        "parent": "AssessAction",
+        "path_to_parent": "Thing > Action > AssessAction",
+        "original_existing_children": [
+            "ChooseAction",
+            "IgnoreAction",
+            "ReactAction",
+            "ReviewAction"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "AnalyzeAction",
+            "MeasureAction",
+            "AppraiseAction",
+            "CompareAction",
+            "EvaluateAction"
+        ]
+    },
+    {
+        "parent": "OrganizationRole",
+        "path_to_parent": "Thing > Intangible > Role > OrganizationRole",
+        "original_existing_children": [
+            "EmployeeRole"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "BoardMember",
+            "MarketingDirector",
+            "CEO",
+            "CFO",
+            "HRManager"
+        ]
+    },
+    {
+        "parent": "PlanAction",
+        "path_to_parent": "Thing > Action > OrganizeAction > PlanAction",
+        "original_existing_children": [
+            "CancelAction"
+        ],
+        "hidden_gold_children": [
+            "ReserveAction",
+            "ScheduleAction"
+        ],
+        "generated_accepted_children": [
+            "EditAction",
+            "ReassignAction",
+            "ModifyAction",
+            "AdjustAction",
+            "ScheduleAction"
+        ]
+    },
+    {
+        "parent": "TherapeuticProcedure",
+        "path_to_parent": "Thing > MedicalEntity > MedicalProcedure > TherapeuticProcedure",
+        "original_existing_children": [
+            "MedicalTherapy"
+        ],
+        "hidden_gold_children": [
+            "PsychologicalTreatment"
+        ],
+        "generated_accepted_children": [
+            "Psychotherapy",
+            "SurgicalIntervention",
+            "Radiotherapy",
+            "PharmacologicalTreatment",
+            "Physiotherapy"
+        ]
+    },
+    {
+        "parent": "PaymentCard",
+        "path_to_parent": "Thing > Intangible > PaymentMethod > PaymentCard",
+        "original_existing_children": [
+            "CreditCard"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "PrepaidCard",
+            "BusinessCard",
+            "DebitCard",
+            "StoreCard",
+            "GiftCard"
+        ]
+    },
+    {
+        "parent": "LegalService",
+        "path_to_parent": "Thing > Place > LocalBusiness > LegalService",
+        "original_existing_children": [
+            "Notary"
+        ],
+        "hidden_gold_children": [
+            "Attorney"
+        ],
+        "generated_accepted_children": [
+            "Attorney",
+            "Lawyer",
+            "LegalConsultant",
+            "ImmigrationLawService",
+            "Paralegal"
+        ]
+    },
+    {
+        "parent": "QualitativeValue",
+        "path_to_parent": "Thing > Intangible > Enumeration > QualitativeValue",
+        "original_existing_children": [
+            "SizeSpecification"
+        ],
+        "hidden_gold_children": [
+            "BedType",
+            "DriveWheelConfigurationValue",
+            "SteeringPositionValue"
+        ],
+        "generated_accepted_children": [
+            "TemperatureSpecification",
+            "IntensitySpecification",
+            "ColorSpecification",
+            "TextureSpecification",
+            "ShapeSpecification"
+        ]
+    },
+    {
+        "parent": "BroadcastService",
+        "path_to_parent": "Thing > Intangible > Service > BroadcastService",
+        "original_existing_children": [
+            "RadioBroadcastService"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "TelevisionBroadcastService",
+            "InternetRadioBroadcastService",
+            "PodcastBroadcastService",
+            "DigitalAudioBroadcastService",
+            "SatelliteBroadcastService"
+        ]
+    },
+    {
+        "parent": "Physician",
+        "path_to_parent": "Thing > Place > LocalBusiness > MedicalBusiness > Physician",
+        "original_existing_children": [
+            "IndividualPhysician"
+        ],
+        "hidden_gold_children": [
+            "PhysiciansOffice"
+        ],
+        "generated_accepted_children": [
+            "Gynecologist",
+            "Neurologist",
+            "Oncologist",
+            "Pediatrician",
+            "Cardiologist"
+        ]
+    },
+    {
+        "parent": "BankAccount",
+        "path_to_parent": "Thing > Intangible > Service > FinancialProduct > BankAccount",
+        "original_existing_children": [
+            "DepositAccount"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "CreditCardAccount",
+            "CheckingAccount",
+            "LoanAccount",
+            "SavingsAccount",
+            "InvestmentAccount"
+        ]
+    },
+    {
+        "parent": "MedicalOrganization",
+        "path_to_parent": "Thing > Organization > MedicalOrganization",
+        "original_existing_children": [
+            "Dentist",
+            "DiagnosticLab",
+            "Hospital",
+            "MedicalClinic",
+            "Pharmacy",
+            "Physician",
+            "VeterinaryCare"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "MentalHealthClinic",
+            "NursingHome",
+            "DialysisCenter",
+            "OptometristOffice",
+            "AmbulanceService"
+        ]
+    }
+]

@@ -1,0 +1,1104 @@
+{
+  "validator": "semantic_v1_parent_only",
+  "threshold": 0.85,
+  "num_cases": 52,
+  "num_soft_hits": 21,
+  "softrecall_at_k": 0.40384615384615385,
+  "file": "threshold_sweep\\expanded_semantic_v1_parent_only_t0p85.json",
+  "soft_threshold": 0.85,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "missing_cases": [],
+  "details": [
+    {
+      "term": "anti-pollution device",
+      "gold_parent": "prevention of pollution",
+      "parent_path": [
+        "environment",
+        "pollution control measures",
+        "prevention of pollution"
+      ],
+      "predicted_children": [
+        "biodegradability",
+        "Chemical treatment",
+        "Microfiltration",
+        "Waste minimization",
+        "Air pollution prevention",
+        "Soil remediation"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Air pollution prevention",
+      "best_semantic_match_score": 0.8093913793563843
+    },
+    {
+      "term": "Adriatic Sea",
+      "gold_parent": "Mediterranean Sea",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "sea",
+        "Mediterranean Sea"
+      ],
+      "predicted_children": [
+        "Aegean Sea",
+        "Adriatic Sea",
+        "Ionian Sea",
+        "Levantine Sea",
+        "Tyrrhenian Sea",
+        "Balearic Sea"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Adriatic Sea",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "Tyrrhenian Sea",
+      "gold_parent": "Mediterranean Sea",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "sea",
+        "Mediterranean Sea"
+      ],
+      "predicted_children": [
+        "Aegean Sea",
+        "Adriatic Sea",
+        "Ionian Sea",
+        "Levantine Sea",
+        "Tyrrhenian Sea",
+        "Balearic Sea"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Tyrrhenian Sea",
+      "best_semantic_match_score": 1.000000238418579
+    },
+    {
+      "term": "Ionian Sea",
+      "gold_parent": "Mediterranean Sea",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "sea",
+        "Mediterranean Sea"
+      ],
+      "predicted_children": [
+        "Aegean Sea",
+        "Adriatic Sea",
+        "Ionian Sea",
+        "Levantine Sea",
+        "Tyrrhenian Sea",
+        "Balearic Sea"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Ionian Sea",
+      "best_semantic_match_score": 1.0000001192092896
+    },
+    {
+      "term": "Ligurian Sea",
+      "gold_parent": "Mediterranean Sea",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "sea",
+        "Mediterranean Sea"
+      ],
+      "predicted_children": [
+        "Aegean Sea",
+        "Adriatic Sea",
+        "Ionian Sea",
+        "Levantine Sea",
+        "Tyrrhenian Sea",
+        "Balearic Sea"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Ionian Sea",
+      "best_semantic_match_score": 0.7640292644500732
+    },
+    {
+      "term": "dolphin",
+      "gold_parent": "marine mammal",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life",
+        "wild mammal",
+        "marine mammal"
+      ],
+      "predicted_children": [
+        "whale",
+        "Dolphin",
+        "Orca",
+        "Manatee"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Dolphin",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "seal",
+      "gold_parent": "marine mammal",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life",
+        "wild mammal",
+        "marine mammal"
+      ],
+      "predicted_children": [
+        "whale",
+        "Dolphin",
+        "Orca",
+        "Manatee"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "whale",
+      "best_semantic_match_score": 0.6332330107688904
+    },
+    {
+      "term": "marsupial",
+      "gold_parent": "wild mammal",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life",
+        "wild mammal"
+      ],
+      "predicted_children": [
+        "fur-bearing animal",
+        "marine mammal",
+        "monkey",
+        "rodent",
+        "carnivore",
+        "ungulate",
+        "primate",
+        "herbivore",
+        "insectivore"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "primate",
+      "best_semantic_match_score": 0.6974964737892151
+    },
+    {
+      "term": "bear",
+      "gold_parent": "wild mammal",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life",
+        "wild mammal"
+      ],
+      "predicted_children": [
+        "fur-bearing animal",
+        "marine mammal",
+        "monkey",
+        "rodent",
+        "carnivore",
+        "ungulate",
+        "primate",
+        "herbivore",
+        "insectivore"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "monkey",
+      "best_semantic_match_score": 0.761581540107727
+    },
+    {
+      "term": "lynx",
+      "gold_parent": "wild mammal",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life",
+        "wild mammal"
+      ],
+      "predicted_children": [
+        "fur-bearing animal",
+        "marine mammal",
+        "monkey",
+        "rodent",
+        "carnivore",
+        "ungulate",
+        "primate",
+        "herbivore",
+        "insectivore"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "carnivore",
+      "best_semantic_match_score": 0.689716100692749
+    },
+    {
+      "term": "wolf",
+      "gold_parent": "wild mammal",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life",
+        "wild mammal"
+      ],
+      "predicted_children": [
+        "fur-bearing animal",
+        "marine mammal",
+        "monkey",
+        "rodent",
+        "carnivore",
+        "ungulate",
+        "primate",
+        "herbivore",
+        "insectivore"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "fur-bearing animal",
+      "best_semantic_match_score": 0.6812695860862732
+    },
+    {
+      "term": "Chiroptera",
+      "gold_parent": "wild mammal",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life",
+        "wild mammal"
+      ],
+      "predicted_children": [
+        "fur-bearing animal",
+        "marine mammal",
+        "monkey",
+        "rodent",
+        "carnivore",
+        "ungulate",
+        "primate",
+        "herbivore",
+        "insectivore"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "rodent",
+      "best_semantic_match_score": 0.6533653736114502
+    },
+    {
+      "term": "dust",
+      "gold_parent": "atmospheric pollutant",
+      "parent_path": [
+        "environment",
+        "nuisance",
+        "pollutant",
+        "atmospheric pollutant"
+      ],
+      "predicted_children": [
+        "stratospheric pollutant",
+        "Tropospheric pollutant",
+        "Volatile organic compound (VOC)",
+        "Particulate matter (PM)",
+        "Nitrogen oxides (NOx)",
+        "Sulfur dioxide (SO2)"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Particulate matter (PM)",
+      "best_semantic_match_score": 0.7161149978637695
+    },
+    {
+      "term": "combustion gases",
+      "gold_parent": "atmospheric pollutant",
+      "parent_path": [
+        "environment",
+        "nuisance",
+        "pollutant",
+        "atmospheric pollutant"
+      ],
+      "predicted_children": [
+        "stratospheric pollutant",
+        "Tropospheric pollutant",
+        "Volatile organic compound (VOC)",
+        "Particulate matter (PM)",
+        "Nitrogen oxides (NOx)",
+        "Sulfur dioxide (SO2)"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Sulfur dioxide (SO2)",
+      "best_semantic_match_score": 0.698707640171051
+    },
+    {
+      "term": "greenhouse gas",
+      "gold_parent": "atmospheric pollutant",
+      "parent_path": [
+        "environment",
+        "nuisance",
+        "pollutant",
+        "atmospheric pollutant"
+      ],
+      "predicted_children": [
+        "stratospheric pollutant",
+        "Tropospheric pollutant",
+        "Volatile organic compound (VOC)",
+        "Particulate matter (PM)",
+        "Nitrogen oxides (NOx)",
+        "Sulfur dioxide (SO2)"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Tropospheric pollutant",
+      "best_semantic_match_score": 0.6905152797698975
+    },
+    {
+      "term": "Black Sea",
+      "gold_parent": "sea",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "sea"
+      ],
+      "predicted_children": [
+        "Mediterranean Sea",
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Southern Ocean"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Mediterranean Sea",
+      "best_semantic_match_score": 0.7301713228225708
+    },
+    {
+      "term": "Red Sea",
+      "gold_parent": "sea",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "sea"
+      ],
+      "predicted_children": [
+        "Mediterranean Sea",
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Southern Ocean"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Mediterranean Sea",
+      "best_semantic_match_score": 0.7410253882408142
+    },
+    {
+      "term": "Caspian Sea",
+      "gold_parent": "sea",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "sea"
+      ],
+      "predicted_children": [
+        "Mediterranean Sea",
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Southern Ocean"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Mediterranean Sea",
+      "best_semantic_match_score": 0.7705782055854797
+    },
+    {
+      "term": "replacement of resources",
+      "gold_parent": "management of resources",
+      "parent_path": [
+        "environment",
+        "environmental policy",
+        "management of resources"
+      ],
+      "predicted_children": [
+        "exploitation of resources",
+        "Conservation of resources",
+        "Optimization of resource allocation",
+        "Resource renewal management",
+        "Sustainable resource utilization",
+        "Waste reduction in resource management"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Conservation of resources",
+      "best_semantic_match_score": 0.8132904767990112
+    },
+    {
+      "term": "evaluation of resources",
+      "gold_parent": "management of resources",
+      "parent_path": [
+        "environment",
+        "environmental policy",
+        "management of resources"
+      ],
+      "predicted_children": [
+        "exploitation of resources",
+        "Conservation of resources",
+        "Optimization of resource allocation",
+        "Resource renewal management",
+        "Sustainable resource utilization",
+        "Waste reduction in resource management"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "exploitation of resources",
+      "best_semantic_match_score": 0.8067384958267212
+    },
+    {
+      "term": "littoral",
+      "gold_parent": "marine environment",
+      "parent_path": [
+        "environment",
+        "physical environment",
+        "aquatic environment",
+        "marine environment"
+      ],
+      "predicted_children": [
+        "sea-bed",
+        "Coral reefs",
+        "Kelp forests",
+        "Open ocean",
+        "Estuaries",
+        "Marine sediments"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "sea-bed",
+      "best_semantic_match_score": 0.6248030066490173
+    },
+    {
+      "term": "pesticide residue",
+      "gold_parent": "pollutant",
+      "parent_path": [
+        "environment",
+        "nuisance",
+        "pollutant"
+      ],
+      "predicted_children": [
+        "atmospheric pollutant",
+        "Aquatic pollutant",
+        "Soil pollutant",
+        "Terrestrial pollutant",
+        "Industrial pollutant",
+        "Domestic pollutant"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Soil pollutant",
+      "best_semantic_match_score": 0.7455913424491882
+    },
+    {
+      "term": "water pollutant",
+      "gold_parent": "pollutant",
+      "parent_path": [
+        "environment",
+        "nuisance",
+        "pollutant"
+      ],
+      "predicted_children": [
+        "atmospheric pollutant",
+        "Aquatic pollutant",
+        "Soil pollutant",
+        "Terrestrial pollutant",
+        "Industrial pollutant",
+        "Domestic pollutant"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Aquatic pollutant",
+      "best_semantic_match_score": 0.9273114800453186
+    },
+    {
+      "term": "tsunami",
+      "gold_parent": "natural disaster",
+      "parent_path": [
+        "environment",
+        "degradation of the environment",
+        "natural disaster"
+      ],
+      "predicted_children": [
+        "bad weather",
+        "drought",
+        "earthquake",
+        "tsunami",
+        "hurricane",
+        "landslide",
+        "volcanic eruption",
+        "flood"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "tsunami",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "volcanic eruption",
+      "gold_parent": "natural disaster",
+      "parent_path": [
+        "environment",
+        "degradation of the environment",
+        "natural disaster"
+      ],
+      "predicted_children": [
+        "bad weather",
+        "drought",
+        "earthquake",
+        "tsunami",
+        "hurricane",
+        "landslide",
+        "volcanic eruption",
+        "flood"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "volcanic eruption",
+      "best_semantic_match_score": 1.0000001192092896
+    },
+    {
+      "term": "flood",
+      "gold_parent": "natural disaster",
+      "parent_path": [
+        "environment",
+        "degradation of the environment",
+        "natural disaster"
+      ],
+      "predicted_children": [
+        "bad weather",
+        "drought",
+        "earthquake",
+        "tsunami",
+        "hurricane",
+        "landslide",
+        "volcanic eruption",
+        "flood"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "flood",
+      "best_semantic_match_score": 1.0000001192092896
+    },
+    {
+      "term": "erosion",
+      "gold_parent": "natural disaster",
+      "parent_path": [
+        "environment",
+        "degradation of the environment",
+        "natural disaster"
+      ],
+      "predicted_children": [
+        "bad weather",
+        "drought",
+        "earthquake",
+        "tsunami",
+        "hurricane",
+        "landslide",
+        "volcanic eruption",
+        "flood"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "flood",
+      "best_semantic_match_score": 0.7421464323997498
+    },
+    {
+      "term": "hurricane",
+      "gold_parent": "natural disaster",
+      "parent_path": [
+        "environment",
+        "degradation of the environment",
+        "natural disaster"
+      ],
+      "predicted_children": [
+        "bad weather",
+        "drought",
+        "earthquake",
+        "tsunami",
+        "hurricane",
+        "landslide",
+        "volcanic eruption",
+        "flood"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "hurricane",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "resources of the sea",
+      "gold_parent": "natural resources",
+      "parent_path": [
+        "environment",
+        "natural resources"
+      ],
+      "predicted_children": [
+        "energy resources",
+        "plant resources",
+        "renewable resources",
+        "water resources",
+        "mineral resources",
+        "soil resources",
+        "forest resources",
+        "air resources",
+        "animal resources"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "water resources",
+      "best_semantic_match_score": 0.8373876810073853
+    },
+    {
+      "term": "animal resources",
+      "gold_parent": "natural resources",
+      "parent_path": [
+        "environment",
+        "natural resources"
+      ],
+      "predicted_children": [
+        "energy resources",
+        "plant resources",
+        "renewable resources",
+        "water resources",
+        "mineral resources",
+        "soil resources",
+        "forest resources",
+        "air resources",
+        "animal resources"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "animal resources",
+      "best_semantic_match_score": 1.0000001192092896
+    },
+    {
+      "term": "mineral resources",
+      "gold_parent": "natural resources",
+      "parent_path": [
+        "environment",
+        "natural resources"
+      ],
+      "predicted_children": [
+        "energy resources",
+        "plant resources",
+        "renewable resources",
+        "water resources",
+        "mineral resources",
+        "soil resources",
+        "forest resources",
+        "air resources",
+        "animal resources"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "mineral resources",
+      "best_semantic_match_score": 0.9999998807907104
+    },
+    {
+      "term": "soil resources",
+      "gold_parent": "natural resources",
+      "parent_path": [
+        "environment",
+        "natural resources"
+      ],
+      "predicted_children": [
+        "energy resources",
+        "plant resources",
+        "renewable resources",
+        "water resources",
+        "mineral resources",
+        "soil resources",
+        "forest resources",
+        "air resources",
+        "animal resources"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "soil resources",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "underwater mineral resources",
+      "gold_parent": "natural resources",
+      "parent_path": [
+        "environment",
+        "natural resources"
+      ],
+      "predicted_children": [
+        "energy resources",
+        "plant resources",
+        "renewable resources",
+        "water resources",
+        "mineral resources",
+        "soil resources",
+        "forest resources",
+        "air resources",
+        "animal resources"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "mineral resources",
+      "best_semantic_match_score": 0.8477330207824707
+    },
+    {
+      "term": "exploitation of the seas",
+      "gold_parent": "exploitation of resources",
+      "parent_path": [
+        "environment",
+        "environmental policy",
+        "management of resources",
+        "exploitation of resources"
+      ],
+      "predicted_children": [
+        "exploitation of the sea-bed",
+        "Exploitation of forests",
+        "Exploitation of minerals",
+        "Exploitation of freshwater resources",
+        "Exploitation of soil and agricultural land",
+        "Exploitation of renewable energy sources"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "exploitation of the sea-bed",
+      "best_semantic_match_score": 0.885408341884613
+    },
+    {
+      "term": "over-exploitation of resources",
+      "gold_parent": "exploitation of resources",
+      "parent_path": [
+        "environment",
+        "environmental policy",
+        "management of resources",
+        "exploitation of resources"
+      ],
+      "predicted_children": [
+        "exploitation of the sea-bed",
+        "Exploitation of forests",
+        "Exploitation of minerals",
+        "Exploitation of freshwater resources",
+        "Exploitation of soil and agricultural land",
+        "Exploitation of renewable energy sources"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Exploitation of freshwater resources",
+      "best_semantic_match_score": 0.832253634929657
+    },
+    {
+      "term": "exhaustion of resources",
+      "gold_parent": "exploitation of resources",
+      "parent_path": [
+        "environment",
+        "environmental policy",
+        "management of resources",
+        "exploitation of resources"
+      ],
+      "predicted_children": [
+        "exploitation of the sea-bed",
+        "Exploitation of forests",
+        "Exploitation of minerals",
+        "Exploitation of freshwater resources",
+        "Exploitation of soil and agricultural land",
+        "Exploitation of renewable energy sources"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Exploitation of freshwater resources",
+      "best_semantic_match_score": 0.7388736009597778
+    },
+    {
+      "term": "Arctic",
+      "gold_parent": "polar region",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "polar region"
+      ],
+      "predicted_children": [
+        "Antarctica",
+        "Arctic",
+        "Greenland ice sheet",
+        "Svalbard archipelago",
+        "Canadian Arctic Archipelago"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Arctic",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "Pacific Ocean",
+      "gold_parent": "ocean",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "ocean"
+      ],
+      "predicted_children": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean",
+        "Southern Ocean",
+        "Mediterranean Sea"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Pacific Ocean",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "Indian Ocean",
+      "gold_parent": "ocean",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "ocean"
+      ],
+      "predicted_children": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean",
+        "Southern Ocean",
+        "Mediterranean Sea"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Indian Ocean",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "Arctic Ocean",
+      "gold_parent": "ocean",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "ocean"
+      ],
+      "predicted_children": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean",
+        "Southern Ocean",
+        "Mediterranean Sea"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Arctic Ocean",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "Antarctic Ocean",
+      "gold_parent": "ocean",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "ocean"
+      ],
+      "predicted_children": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean",
+        "Southern Ocean",
+        "Mediterranean Sea"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "Southern Ocean",
+      "best_semantic_match_score": 0.884848952293396
+    },
+    {
+      "term": "Norwegian Sea",
+      "gold_parent": "Atlantic Ocean",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "ocean",
+        "Atlantic Ocean"
+      ],
+      "predicted_children": [
+        "North Sea",
+        "Mediterranean Sea",
+        "Azores Basin",
+        "Sargasso Sea",
+        "Gulf of Guinea",
+        "Irminger Sea"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "North Sea",
+      "best_semantic_match_score": 0.8066818714141846
+    },
+    {
+      "term": "English Channel",
+      "gold_parent": "Atlantic Ocean",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "ocean",
+        "Atlantic Ocean"
+      ],
+      "predicted_children": [
+        "North Sea",
+        "Mediterranean Sea",
+        "Azores Basin",
+        "Sargasso Sea",
+        "Gulf of Guinea",
+        "Irminger Sea"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "North Sea",
+      "best_semantic_match_score": 0.5766025185585022
+    },
+    {
+      "term": "Irish Sea",
+      "gold_parent": "Atlantic Ocean",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "ocean",
+        "Atlantic Ocean"
+      ],
+      "predicted_children": [
+        "North Sea",
+        "Mediterranean Sea",
+        "Azores Basin",
+        "Sargasso Sea",
+        "Gulf of Guinea",
+        "Irminger Sea"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "North Sea",
+      "best_semantic_match_score": 0.7515929937362671
+    },
+    {
+      "term": "Baltic Sea",
+      "gold_parent": "Atlantic Ocean",
+      "parent_path": [
+        "environment",
+        "geophysical environment",
+        "ocean",
+        "Atlantic Ocean"
+      ],
+      "predicted_children": [
+        "North Sea",
+        "Mediterranean Sea",
+        "Azores Basin",
+        "Sargasso Sea",
+        "Gulf of Guinea",
+        "Irminger Sea"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "North Sea",
+      "best_semantic_match_score": 0.7409451007843018
+    },
+    {
+      "term": "pollution of waterways",
+      "gold_parent": "water pollution",
+      "parent_path": [
+        "environment",
+        "pollution",
+        "water pollution"
+      ],
+      "predicted_children": [
+        "marine pollution",
+        "River pollution",
+        "Lake pollution",
+        "Groundwater pollution",
+        "Pesticide water pollution",
+        "Heavy metal water pollution"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "River pollution",
+      "best_semantic_match_score": 0.897508978843689
+    },
+    {
+      "term": "eutrophication",
+      "gold_parent": "water pollution",
+      "parent_path": [
+        "environment",
+        "pollution",
+        "water pollution"
+      ],
+      "predicted_children": [
+        "marine pollution",
+        "River pollution",
+        "Lake pollution",
+        "Groundwater pollution",
+        "Pesticide water pollution",
+        "Heavy metal water pollution"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "marine pollution",
+      "best_semantic_match_score": 0.7262017726898193
+    },
+    {
+      "term": "inflammable product",
+      "gold_parent": "dangerous substance",
+      "parent_path": [
+        "environment",
+        "nuisance",
+        "dangerous substance"
+      ],
+      "predicted_children": [
+        "carcinogenic substance",
+        "Mutagenic substance",
+        "Teratogenic substance",
+        "Neurotoxic substance",
+        "Flammable substance",
+        "Explosive substance"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Flammable substance",
+      "best_semantic_match_score": 0.7920825481414795
+    },
+    {
+      "term": "toxic substance",
+      "gold_parent": "dangerous substance",
+      "parent_path": [
+        "environment",
+        "nuisance",
+        "dangerous substance"
+      ],
+      "predicted_children": [
+        "carcinogenic substance",
+        "Mutagenic substance",
+        "Teratogenic substance",
+        "Neurotoxic substance",
+        "Flammable substance",
+        "Explosive substance"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "Neurotoxic substance",
+      "best_semantic_match_score": 0.8302911520004272
+    },
+    {
+      "term": "fish",
+      "gold_parent": "animal life",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life"
+      ],
+      "predicted_children": [
+        "wild mammal",
+        "bird",
+        "wild reptile",
+        "amphibian",
+        "fish"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "fish",
+      "best_semantic_match_score": 1.0
+    },
+    {
+      "term": "reptile",
+      "gold_parent": "animal life",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life"
+      ],
+      "predicted_children": [
+        "wild mammal",
+        "bird",
+        "wild reptile",
+        "amphibian",
+        "fish"
+      ],
+      "soft_hit": true,
+      "best_semantic_match_prediction": "wild reptile",
+      "best_semantic_match_score": 0.923317551612854
+    },
+    {
+      "term": "insect",
+      "gold_parent": "animal life",
+      "parent_path": [
+        "environment",
+        "wildlife",
+        "animal life"
+      ],
+      "predicted_children": [
+        "wild mammal",
+        "bird",
+        "wild reptile",
+        "amphibian",
+        "fish"
+      ],
+      "soft_hit": false,
+      "best_semantic_match_prediction": "bird",
+      "best_semantic_match_score": 0.6690874099731445
+    }
+  ]
+}

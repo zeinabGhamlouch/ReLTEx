@@ -1,0 +1,219 @@
+[
+    {
+        "parent": "climate change",
+        "path_to_parent": "environment > degradation of the environment > climate change",
+        "original_existing_children": [
+            "global warming"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "glacial retreat",
+            "ocean acidification",
+            "melting ice caps",
+            "extreme weather events",
+            "level rise"
+        ]
+    },
+    {
+        "parent": "emission trading",
+        "path_to_parent": "environment > climate change policy > emission trading",
+        "original_existing_children": [
+            "EU Emissions Trading Scheme"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Regional Greenhouse Gas Initiative (RGGI)",
+            "Australian Carbon Pollution Reduction Trading Scheme (ACPRS)",
+            "and-Trade Program",
+            "National Emissions Trading Scheme (NETS) (UK)",
+            "Sho Emission Trading"
+        ]
+    },
+    {
+        "parent": "electromagnetic interference",
+        "path_to_parent": "environment > nuisance > electromagnetic interference",
+        "original_existing_children": [
+            "non-ionising radiation"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "transient noise",
+            "electromagnetic noise",
+            "electrical noise",
+            "harmonic interference",
+            "radio frequency interference"
+        ]
+    },
+    {
+        "parent": "ecosystem",
+        "path_to_parent": "environment > physical environment > ecosystem",
+        "original_existing_children": [
+            "biotope",
+            "marine ecosystem",
+            "terrestrial ecosystem"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "grassland ecosystem",
+            "desert ecosystem",
+            "freshwater ecosystem",
+            "wetland ecosystem",
+            "forest ecosystem"
+        ]
+    },
+    {
+        "parent": "nuisance",
+        "path_to_parent": "environment > nuisance",
+        "original_existing_children": [
+            "dangerous substance",
+            "electromagnetic interference",
+            "mechanical vibration",
+            "noise",
+            "pollutant",
+            "thermal discharge"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "visual blight",
+            "odor",
+            "pest infestation",
+            "light pollution",
+            "waste accumulation"
+        ]
+    },
+    {
+        "parent": "waste",
+        "path_to_parent": "environment > waste",
+        "original_existing_children": [
+            "agricultural waste",
+            "chemical waste",
+            "domestic waste",
+            "electronic waste",
+            "export of waste",
+            "hazardous waste",
+            "hospital waste",
+            "industrial waste",
+            "metal waste",
+            "non-recoverable waste",
+            "radioactive waste",
+            "sewage sludge",
+            "unauthorised dumping",
+            "used oil",
+            "wastewater"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "biomedical waste",
+            "construction waste",
+            "textile waste",
+            "mining waste",
+            "plastic waste"
+        ]
+    },
+    {
+        "parent": "pollution control",
+        "path_to_parent": "environment > pollution control measures > pollution control",
+        "original_existing_children": [
+            "degree of pollution"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "pollutant concentration",
+            "removal efficiency",
+            "emission reduction",
+            "abatement efficiency",
+            "compliance level"
+        ]
+    },
+    {
+        "parent": "polar region",
+        "path_to_parent": "environment > geophysical environment > polar region",
+        "original_existing_children": [
+            "Antarctica"
+        ],
+        "hidden_gold_children": [
+            "Arctic"
+        ],
+        "generated_accepted_children": [
+            "Canada",
+            "Greenland",
+            "USA",
+            "Norway",
+            "Russia"
+        ]
+    },
+    {
+        "parent": "storage of waste",
+        "path_to_parent": "environment > waste management > storage of waste",
+        "original_existing_children": [
+            "underground storage of waste"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Engineered containment cells",
+            "Surface impoundments",
+            "Landfill cells",
+            "Aboveground storage tanks",
+            "Surface storage facilities"
+        ]
+    },
+    {
+        "parent": "natural resources",
+        "path_to_parent": "environment > natural resources",
+        "original_existing_children": [
+            "energy resources",
+            "plant resources",
+            "renewable resources",
+            "water resources"
+        ],
+        "hidden_gold_children": [
+            "animal resources",
+            "mineral resources",
+            "resources of the sea",
+            "soil resources",
+            "underwater mineral resources"
+        ],
+        "generated_accepted_children": [
+            "atmospheric resources",
+            "wildlife resources",
+            "soil resources",
+            "genetic resources",
+            "mineral resources"
+        ]
+    },
+    {
+        "parent": "climate change policy",
+        "path_to_parent": "environment > climate change policy",
+        "original_existing_children": [
+            "adaptation to climate change",
+            "clean development mechanism",
+            "emission allowance",
+            "emission trading",
+            "joint implementation",
+            "reduction of gas emissions"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "carbon capture technology",
+            "international carbon standard",
+            "carbon pricing",
+            "carbon offset program",
+            "carbon sink"
+        ]
+    },
+    {
+        "parent": "marine pollution",
+        "path_to_parent": "environment > pollution > water pollution > marine pollution",
+        "original_existing_children": [
+            "pollution from land-based sources"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Intentional dumping",
+            "Offshore industrial discharges",
+            "Ship waste and effluents",
+            "Underwater construction and mining",
+            "Accidental spills"
+        ]
+    }
+]

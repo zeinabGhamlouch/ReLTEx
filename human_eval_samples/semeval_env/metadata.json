@@ -1,0 +1,21 @@
+{
+    "sampling": {
+        "random_seed": 38,
+        "sample_percentage": 20.0,
+        "sample_size": 12,
+        "total_eligible_parents": 59,
+        "constraints": [
+            "exclude root node",
+            "exclude leaf nodes",
+            "sampled parent must have at least 1 existing child"
+        ],
+        "hidden_gold_children": "computed as gold children minus seed children"
+    },
+    "outputs": [
+        "sampled_parents.json",
+        "model1_samples.json",
+        "model2_samples.json",
+        "model3_samples.json",
+        "model4_samples.json"
+    ]
+}

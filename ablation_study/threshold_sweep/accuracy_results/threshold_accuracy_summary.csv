@@ -1,0 +1,10 @@
+validator,threshold,num_cases,num_hits,accuracy_recall_at_k,file
+classifier_with_path,0.85,52,18,0.34615384615384615,threshold_sweep\expanded_classifier_with_path_t0p85.json
+classifier_with_path,0.9,52,18,0.34615384615384615,threshold_sweep\expanded_classifier_with_path_t0p9.json
+classifier_with_path,0.95,52,18,0.34615384615384615,threshold_sweep\expanded_classifier_with_path_t0p95.json
+semantic_v1_parent_only,0.83,52,17,0.3269230769230769,threshold_sweep\expanded_semantic_v1_parent_only_t0p83.json
+semantic_v1_parent_only,0.85,52,16,0.3076923076923077,threshold_sweep\expanded_semantic_v1_parent_only_t0p85.json
+semantic_v1_parent_only,0.87,52,15,0.28846153846153844,threshold_sweep\expanded_semantic_v1_parent_only_t0p87.json
+semantic_v2_contextual,0.83,52,17,0.3269230769230769,threshold_sweep\expanded_semantic_v2_contextual_t0p83.json
+semantic_v2_contextual,0.85,52,16,0.3076923076923077,threshold_sweep\expanded_semantic_v2_contextual_t0p85.json
+semantic_v2_contextual,0.87,52,11,0.21153846153846154,threshold_sweep\expanded_semantic_v2_contextual_t0p87.json

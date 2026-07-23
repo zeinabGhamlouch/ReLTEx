@@ -1,0 +1,219 @@
+[
+    {
+        "parent": "electromagnetic interference",
+        "path_to_parent": "environment > nuisance > electromagnetic interference",
+        "original_existing_children": [
+            "non-ionising radiation"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Magnetic Coupling Interference (MCI)",
+            "Radio Frequency Interference (RFI)",
+            "Inductive Coupling Interference (ICI)",
+            "Current Harmonic Distortion (CHD)",
+            "Voltage Stress Interference (VSI)"
+        ]
+    },
+    {
+        "parent": "nuisance",
+        "path_to_parent": "environment > nuisance",
+        "original_existing_children": [
+            "dangerous substance",
+            "electromagnetic interference",
+            "mechanical vibration",
+            "noise",
+            "pollutant",
+            "thermal discharge"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Air pollution odor",
+            "Light pollution",
+            "Vibration noise",
+            "Radiofrequency interference",
+            "Visual clutter"
+        ]
+    },
+    {
+        "parent": "ecosystem",
+        "path_to_parent": "environment > physical environment > ecosystem",
+        "original_existing_children": [
+            "biotope",
+            "marine ecosystem",
+            "terrestrial ecosystem"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "freshwater ecosystem",
+            "desert ecosystem",
+            "rainforest ecosystem",
+            "mangrove ecosystem",
+            "coral reef ecosystem"
+        ]
+    },
+    {
+        "parent": "polar region",
+        "path_to_parent": "environment > geophysical environment > polar region",
+        "original_existing_children": [
+            "Antarctica"
+        ],
+        "hidden_gold_children": [
+            "Arctic"
+        ],
+        "generated_accepted_children": [
+            "Baffin Bay",
+            "Arctic",
+            "Svalbard Archipelago",
+            "Greenland Ice Sheet",
+            "Canadian Arctic Archipelago"
+        ]
+    },
+    {
+        "parent": "pollution control",
+        "path_to_parent": "environment > pollution control measures > pollution control",
+        "original_existing_children": [
+            "degree of pollution"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Water pollution treatment",
+            "Soil contamination remediation",
+            "Air quality monitoring",
+            "Noise abatement methods",
+            "Waste management strategies"
+        ]
+    },
+    {
+        "parent": "climate change",
+        "path_to_parent": "environment > degradation of the environment > climate change",
+        "original_existing_children": [
+            "global warming"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Greenhouse gas emissions and climate change",
+            "Climate change impact assessment",
+            "Climate change adaptation measures",
+            "Climate change mitigation strategies",
+            "Climate change policy and legislation"
+        ]
+    },
+    {
+        "parent": "waste",
+        "path_to_parent": "environment > waste",
+        "original_existing_children": [
+            "agricultural waste",
+            "chemical waste",
+            "domestic waste",
+            "electronic waste",
+            "export of waste",
+            "hazardous waste",
+            "hospital waste",
+            "industrial waste",
+            "metal waste",
+            "non-recoverable waste",
+            "radioactive waste",
+            "sewage sludge",
+            "unauthorised dumping",
+            "used oil",
+            "wastewater"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "construction debris",
+            "battery waste",
+            "textile waste",
+            "food waste",
+            "plastic waste"
+        ]
+    },
+    {
+        "parent": "marine pollution",
+        "path_to_parent": "environment > pollution > water pollution > marine pollution",
+        "original_existing_children": [
+            "pollution from land-based sources"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Nutrient pollution in seas",
+            "Pollution from oil spills",
+            "Noise pollution at sea",
+            "Marine plastic pollution",
+            "Pollution from chemical runoff"
+        ]
+    },
+    {
+        "parent": "climate change policy",
+        "path_to_parent": "environment > climate change policy",
+        "original_existing_children": [
+            "adaptation to climate change",
+            "clean development mechanism",
+            "emission allowance",
+            "emission trading",
+            "joint implementation",
+            "reduction of gas emissions"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Carbon pricing policies",
+            "Energy efficiency regulations",
+            "Renewable energy incentives",
+            "Climate change mitigation strategies",
+            "Sustainable agriculture practices"
+        ]
+    },
+    {
+        "parent": "natural resources",
+        "path_to_parent": "environment > natural resources",
+        "original_existing_children": [
+            "energy resources",
+            "plant resources",
+            "renewable resources",
+            "water resources"
+        ],
+        "hidden_gold_children": [
+            "animal resources",
+            "mineral resources",
+            "resources of the sea",
+            "soil resources",
+            "underwater mineral resources"
+        ],
+        "generated_accepted_children": [
+            "atmospheric resources",
+            "mineral resources",
+            "geological resources",
+            "animal resources",
+            "soil resources"
+        ]
+    },
+    {
+        "parent": "emission trading",
+        "path_to_parent": "environment > climate change policy > emission trading",
+        "original_existing_children": [
+            "EU Emissions Trading Scheme"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "Voluntary Emissions Trading",
+            "and-Trade Programs in Developing Countries",
+            "Carbon Offset Market",
+            "Carbon Credits for Forestry Projects",
+            "International Emissions Trading System"
+        ]
+    },
+    {
+        "parent": "storage of waste",
+        "path_to_parent": "environment > waste management > storage of waste",
+        "original_existing_children": [
+            "underground storage of waste"
+        ],
+        "hidden_gold_children": [],
+        "generated_accepted_children": [
+            "compacted storage of waste",
+            "containerized storage of waste",
+            "landfill storage of waste",
+            "storage silos for waste",
+            "above ground storage of waste"
+        ]
+    }
+]

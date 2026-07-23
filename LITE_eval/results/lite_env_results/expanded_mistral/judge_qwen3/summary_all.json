@@ -1,0 +1,29 @@
+{
+  "SCA": {
+    "metric": "SCA",
+    "file": "task_score0.xlsx",
+    "average_score": 7.317507841459937,
+    "num_scores": 7014,
+    "num_prompts_total": 1370,
+    "num_prompts_completed": 1370,
+    "is_complete": true
+  },
+  "HRR": {
+    "metric": "HRR",
+    "file": "task_score1.xlsx",
+    "average_score": 6.965573770491804,
+    "num_scores": 4880,
+    "num_prompts_total": 1370,
+    "num_prompts_completed": 1370,
+    "is_complete": true
+  },
+  "HRE_HRI": {
+    "metric": "HRE_HRI",
+    "file": "task_score2.xlsx",
+    "average_score": 8.884028484231942,
+    "num_scores": 5898,
+    "num_prompts_total": 1370,
+    "num_prompts_completed": 1370,
+    "is_complete": true
+  }
+}

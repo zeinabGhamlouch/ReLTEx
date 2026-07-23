@@ -1,0 +1,74 @@
+[
+  {
+    "validator": "classifier_with_path",
+    "threshold": 0.85,
+    "num_cases": 52,
+    "num_soft_hits": 23,
+    "softrecall_at_k": 0.4423076923076923,
+    "file": "threshold_sweep\\expanded_classifier_with_path_t0p85.json"
+  },
+  {
+    "validator": "classifier_with_path",
+    "threshold": 0.9,
+    "num_cases": 52,
+    "num_soft_hits": 23,
+    "softrecall_at_k": 0.4423076923076923,
+    "file": "threshold_sweep\\expanded_classifier_with_path_t0p9.json"
+  },
+  {
+    "validator": "classifier_with_path",
+    "threshold": 0.95,
+    "num_cases": 52,
+    "num_soft_hits": 23,
+    "softrecall_at_k": 0.4423076923076923,
+    "file": "threshold_sweep\\expanded_classifier_with_path_t0p95.json"
+  },
+  {
+    "validator": "semantic_v1_parent_only",
+    "threshold": 0.83,
+    "num_cases": 52,
+    "num_soft_hits": 22,
+    "softrecall_at_k": 0.4230769230769231,
+    "file": "threshold_sweep\\expanded_semantic_v1_parent_only_t0p83.json"
+  },
+  {
+    "validator": "semantic_v1_parent_only",
+    "threshold": 0.85,
+    "num_cases": 52,
+    "num_soft_hits": 21,
+    "softrecall_at_k": 0.40384615384615385,
+    "file": "threshold_sweep\\expanded_semantic_v1_parent_only_t0p85.json"
+  },
+  {
+    "validator": "semantic_v1_parent_only",
+    "threshold": 0.87,
+    "num_cases": 52,
+    "num_soft_hits": 20,
+    "softrecall_at_k": 0.38461538461538464,
+    "file": "threshold_sweep\\expanded_semantic_v1_parent_only_t0p87.json"
+  },
+  {
+    "validator": "semantic_v2_contextual",
+    "threshold": 0.83,
+    "num_cases": 52,
+    "num_soft_hits": 22,
+    "softrecall_at_k": 0.4230769230769231,
+    "file": "threshold_sweep\\expanded_semantic_v2_contextual_t0p83.json"
+  },
+  {
+    "validator": "semantic_v2_contextual",
+    "threshold": 0.85,
+    "num_cases": 52,
+    "num_soft_hits": 21,
+    "softrecall_at_k": 0.40384615384615385,
+    "file": "threshold_sweep\\expanded_semantic_v2_contextual_t0p85.json"
+  },
+  {
+    "validator": "semantic_v2_contextual",
+    "threshold": 0.87,
+    "num_cases": 52,
+    "num_soft_hits": 16,
+    "softrecall_at_k": 0.3076923076923077,
+    "file": "threshold_sweep\\expanded_semantic_v2_contextual_t0p87.json"
+  }
+]

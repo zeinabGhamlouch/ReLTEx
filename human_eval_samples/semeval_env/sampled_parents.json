@@ -1,0 +1,135 @@
+[
+    {
+        "parent": "ecosystem",
+        "path_to_parent": "environment > physical environment > ecosystem",
+        "original_existing_children": [
+            "biotope",
+            "marine ecosystem",
+            "terrestrial ecosystem"
+        ],
+        "hidden_gold_children": []
+    },
+    {
+        "parent": "natural resources",
+        "path_to_parent": "environment > natural resources",
+        "original_existing_children": [
+            "energy resources",
+            "plant resources",
+            "renewable resources",
+            "water resources"
+        ],
+        "hidden_gold_children": [
+            "animal resources",
+            "mineral resources",
+            "resources of the sea",
+            "soil resources",
+            "underwater mineral resources"
+        ]
+    },
+    {
+        "parent": "nuisance",
+        "path_to_parent": "environment > nuisance",
+        "original_existing_children": [
+            "dangerous substance",
+            "electromagnetic interference",
+            "mechanical vibration",
+            "noise",
+            "pollutant",
+            "thermal discharge"
+        ],
+        "hidden_gold_children": []
+    },
+    {
+        "parent": "waste",
+        "path_to_parent": "environment > waste",
+        "original_existing_children": [
+            "agricultural waste",
+            "chemical waste",
+            "domestic waste",
+            "electronic waste",
+            "export of waste",
+            "hazardous waste",
+            "hospital waste",
+            "industrial waste",
+            "metal waste",
+            "non-recoverable waste",
+            "radioactive waste",
+            "sewage sludge",
+            "unauthorised dumping",
+            "used oil",
+            "wastewater"
+        ],
+        "hidden_gold_children": []
+    },
+    {
+        "parent": "pollution control",
+        "path_to_parent": "environment > pollution control measures > pollution control",
+        "original_existing_children": [
+            "degree of pollution"
+        ],
+        "hidden_gold_children": []
+    },
+    {
+        "parent": "climate change",
+        "path_to_parent": "environment > degradation of the environment > climate change",
+        "original_existing_children": [
+            "global warming"
+        ],
+        "hidden_gold_children": []
+    },
+    {
+        "parent": "emission trading",
+        "path_to_parent": "environment > climate change policy > emission trading",
+        "original_existing_children": [
+            "EU Emissions Trading Scheme"
+        ],
+        "hidden_gold_children": []
+    },
+    {
+        "parent": "polar region",
+        "path_to_parent": "environment > geophysical environment > polar region",
+        "original_existing_children": [
+            "Antarctica"
+        ],
+        "hidden_gold_children": [
+            "Arctic"
+        ]
+    },
+    {
+        "parent": "marine pollution",
+        "path_to_parent": "environment > pollution > water pollution > marine pollution",
+        "original_existing_children": [
+            "pollution from land-based sources"
+        ],
+        "hidden_gold_children": []
+    },
+    {
+        "parent": "electromagnetic interference",
+        "path_to_parent": "environment > nuisance > electromagnetic interference",
+        "original_existing_children": [
+            "non-ionising radiation"
+        ],
+        "hidden_gold_children": []
+    },
+    {
+        "parent": "storage of waste",
+        "path_to_parent": "environment > waste management > storage of waste",
+        "original_existing_children": [
+            "underground storage of waste"
+        ],
+        "hidden_gold_children": []
+    },
+    {
+        "parent": "climate change policy",
+        "path_to_parent": "environment > climate change policy",
+        "original_existing_children": [
+            "adaptation to climate change",
+            "clean development mechanism",
+            "emission allowance",
+            "emission trading",
+            "joint implementation",
+            "reduction of gas emissions"
+        ],
+        "hidden_gold_children": []
+    }
+]

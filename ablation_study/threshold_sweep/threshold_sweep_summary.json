@@ -1,0 +1,83 @@
+[
+    {
+        "prompt_variant": "local",
+        "validator": "semantic_v1_parent_only",
+        "threshold": 0.83,
+        "total_candidates": 293,
+        "total_accepted": 284,
+        "acceptance_rate": 0.9692832764505119,
+        "output_file": "ablation_study/threshold_sweep/threshold_sweep_outputs/local/threshold_sweep/expanded_semantic_v1_parent_only_t0p83.json"
+    },
+    {
+        "prompt_variant": "local",
+        "validator": "semantic_v1_parent_only",
+        "threshold": 0.85,
+        "total_candidates": 293,
+        "total_accepted": 272,
+        "acceptance_rate": 0.9283276450511946,
+        "output_file": "ablation_study/threshold_sweep/threshold_sweep_outputs/local/threshold_sweep/expanded_semantic_v1_parent_only_t0p85.json"
+    },
+    {
+        "prompt_variant": "local",
+        "validator": "semantic_v1_parent_only",
+        "threshold": 0.87,
+        "total_candidates": 293,
+        "total_accepted": 233,
+        "acceptance_rate": 0.7952218430034129,
+        "output_file": "ablation_study/threshold_sweep/threshold_sweep_outputs/local/threshold_sweep/expanded_semantic_v1_parent_only_t0p87.json"
+    },
+    {
+        "prompt_variant": "local",
+        "validator": "semantic_v2_contextual",
+        "threshold": 0.83,
+        "total_candidates": 293,
+        "total_accepted": 283,
+        "acceptance_rate": 0.9658703071672355,
+        "output_file": "ablation_study/threshold_sweep/threshold_sweep_outputs/local/threshold_sweep/expanded_semantic_v2_contextual_t0p83.json"
+    },
+    {
+        "prompt_variant": "local",
+        "validator": "semantic_v2_contextual",
+        "threshold": 0.85,
+        "total_candidates": 293,
+        "total_accepted": 247,
+        "acceptance_rate": 0.8430034129692833,
+        "output_file": "ablation_study/threshold_sweep/threshold_sweep_outputs/local/threshold_sweep/expanded_semantic_v2_contextual_t0p85.json"
+    },
+    {
+        "prompt_variant": "local",
+        "validator": "semantic_v2_contextual",
+        "threshold": 0.87,
+        "total_candidates": 293,
+        "total_accepted": 174,
+        "acceptance_rate": 0.5938566552901023,
+        "output_file": "ablation_study/threshold_sweep/threshold_sweep_outputs/local/threshold_sweep/expanded_semantic_v2_contextual_t0p87.json"
+    },
+    {
+        "prompt_variant": "local",
+        "validator": "classifier_with_path",
+        "threshold": 0.85,
+        "total_candidates": 293,
+        "total_accepted": 290,
+        "acceptance_rate": 0.9897610921501706,
+        "output_file": "ablation_study/threshold_sweep/threshold_sweep_outputs/local/threshold_sweep/expanded_classifier_with_path_t0p85.json"
+    },
+    {
+        "prompt_variant": "local",
+        "validator": "classifier_with_path",
+        "threshold": 0.9,
+        "total_candidates": 293,
+        "total_accepted": 290,
+        "acceptance_rate": 0.9897610921501706,
+        "output_file": "ablation_study/threshold_sweep/threshold_sweep_outputs/local/threshold_sweep/expanded_classifier_with_path_t0p9.json"
+    },
+    {
+        "prompt_variant": "local",
+        "validator": "classifier_with_path",
+        "threshold": 0.95,
+        "total_candidates": 293,
+        "total_accepted": 289,
+        "acceptance_rate": 0.9863481228668942,
+        "output_file": "ablation_study/threshold_sweep/threshold_sweep_outputs/local/threshold_sweep/expanded_classifier_with_path_t0p95.json"
+    }
+]
