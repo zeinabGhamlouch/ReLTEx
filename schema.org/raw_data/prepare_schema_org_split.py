@@ -7,8 +7,8 @@ from pathlib import Path
 from typing import Dict, List, Tuple, Set, Optional
 
 
-INPUT_PATH = Path("schema.org/schema_org.json")
-OUTPUT_DIR = Path("schema.org")
+INPUT_PATH = Path("schema.org/raw_data/schema_org.json")
+OUTPUT_DIR = Path("schema.org/split_data")
 TEST_RATIO = 0.2
 MIN_VISIBLE_SIBLINGS = 1
 MAX_HIDDEN_PER_PARENT = 5
