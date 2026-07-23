@@ -196,7 +196,3 @@ python train_taxonomy_edge_classifier_with_path.py
 ```bash
 python ReLTEx.py ...
 ```
-
-  year={2026}
-}
-```
