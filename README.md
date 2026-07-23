@@ -1,88 +1,202 @@
-# ReLTEx
+# ReLTEx: ReLiable Taxonomy Expansion with Large Language Models
 
-ReLTEx is a framework for ReLiable Taxonomy Expansion using Large Language Models (LLMs) combined with structure-aware validation mechanisms.
+> Official implementation of **ReLTEx**, a framework for structure-aware taxonomy expansion using Large Language Models.
 
-The framework extends an initial seed taxonomy by generating candidate child concepts through LLM prompting, validating generated relations using multiple validation strategies, and controlling recursive expansion through adaptive stopping criteria.
+ReLTEx expands existing taxonomies by combining **LLM-based concept generation** with **structure-aware validation**, allowing new concepts to be added recursively while preserving taxonomic consistency. Unlike purely generative approaches, ReLTEx verifies every generated parent-child relation before insertion using semantic, classifier-based, or LLM-based validation strategies.
 
-The project focuses on improving the quality, consistency, and scalability of automatic taxonomy enrichment.
-
----
-
-## Overview
-
-Taxonomy construction and expansion are fundamental tasks for organizing structured knowledge across domains such as knowledge graphs, semantic search, recommendation systems, and information retrieval.
-
-While modern LLMs are capable of generating semantically relevant concepts, directly integrating generated outputs into taxonomies often introduces:
-
-- Semantic drift
-- Redundant concepts
-- Incorrect hierarchical relations
-- Instance-type confusion
-- Uncontrolled recursive growth
-
-ReLTEx addresses these limitations through a hybrid pipeline that combines:
-
-1. LLM-based candidate generation
-2. Structure-aware validation
-3. Adaptive expansion control
-4. Multi-metric evaluation
+The repository contains the complete implementation used in our paper, including the expansion pipeline, validation modules, evaluation metrics, human evaluation resources, and ablation studies.
 
 ---
 
-## Main Features
+## ✨ Highlights
 
-- Recursive taxonomy expansion
-- Context-aware prompting using hierarchical paths
-- Multiple validation strategies:
-  - Semantic similarity filtering
-  - LLM-as-a-judge validation
-  - Path-aware classifier validation
-- Adaptive stopping criteria
-- Taxonomy canonicalization and duplicate merging
-- Generative taxonomy evaluation pipeline
-- Support for multiple LLM backends through Ollama
+- Recursive taxonomy expansion from a seed taxonomy
+- Hierarchical context-aware prompting
+- Multiple interchangeable validation modules
+  - Semantic Similarity
+  - Context-aware Semantic Validation
+  - LLM-as-a-Judge
+  - Path-aware Relation Classifier
+- Adaptive expansion stopping
+- Automatic, human, and LITE evaluation
+- Support for multiple LLMs through Ollama
 
 ---
 
-## Pipeline
+# Repository Organization
 
-The ReLTEx pipeline follows the workflow below:
+```
+ReLTEx/
+│
+├── ReLTEx.py
+│   Main expansion pipeline.
+│
+├── train_taxonomy_edge_classifier_with_path.py
+│   Train the path-aware taxonomy classifier.
+│
+├── SemEval/
+│   SemEval-2016 Environment benchmark.
+│
+├── schema.org/
+│   Schema.org benchmark.
+│
+├── Evaluation_metrics/
+│   Automatic evaluation metrics.
+│
+├── human_eval_samples/
+│   Human evaluation benchmark.
+│
+├── LITE_eval/
+│   LITE benchmark.
+│
+├── ablation_study/
+│   Ablation experiments.
+│
+└── README.md
+```
 
-```text
+---
+
+# Pipeline
+
+ReLTEx follows a modular expansion pipeline:
+
+```
 Seed Taxonomy
-      ↓
+      │
+      ▼
 Context Construction
-      ↓
+      │
+      ▼
 LLM Candidate Generation
-      ↓
-Validation Module
-      ↓
-Adaptive Expansion Control
-      ↓
+      │
+      ▼
+Structure-aware Validation
+      │
+      ▼
+Adaptive Expansion
+      │
+      ▼
 Expanded Taxonomy
-      ↓
+      │
+      ▼
 Evaluation
 ```
 
-### Generation Context
-
-Each generation prompt incorporates hierarchical context including:
-
-- Parent path from the taxonomy root
-- Existing children
-
-This helps the LLM generate contextually appropriate subclasses rather than isolated semantic neighbors.
+Each generated concept is validated before being inserted into the taxonomy, substantially reducing invalid hierarchical relations and semantic drift.
 
 ---
 
-## Adaptive Expansion Control
+# Validation Modules
 
-ReLTEx dynamically controls recursive expansion to prevent uncontrolled taxonomy growth.
+ReLTEx provides multiple validation strategies that can be used independently or compared experimentally.
 
-Branches are terminated when:
+| Validator | Description |
+|-----------|-------------|
+| Semantic Similarity | Filters candidates using embedding similarity |
+| Context-aware Similarity | Incorporates surrounding taxonomy context during validation |
+| LLM-as-a-Judge | Uses an LLM to verify parent-child relations |
+| Path-aware Classifier | Binary classifier trained on taxonomy paths |
 
-- No generated candidates satisfy validation requirements
-- Expansion quality drops below predefined thresholds
+---
 
-This mechanism reduces semantic drift in deeper taxonomy levels.
+# Benchmarks
 
+The repository includes experiments on two taxonomy benchmarks.
+
+## SemEval-2016 Environment
+
+```
+SemEval/
+├── raw_data/
+├── split_data/
+├── enriched_for_masked/
+└── full_pipeline_*/
+```
+
+## Schema.org
+
+```
+schema.org/
+├── raw_data/
+├── split_data/
+├── enriched_for_masked/
+└── full_pipeline_*/
+```
+
+Both benchmarks include the original taxonomy, masked evaluation split, generated expansions, and experimental outputs.
+
+---
+
+# Evaluation
+
+The repository implements the evaluation protocol introduced in the paper.
+
+### Automatic Metrics
+
+- Recall@K
+- Soft Recall
+- Mean Reciprocal Rank (MRR)
+- Wu & Palmer Similarity
+
+Implementation:
+
+```
+Evaluation_metrics/
+```
+
+---
+
+### Human Evaluation
+
+```
+human_eval_samples/
+```
+
+Contains anonymized samples used for manual assessment of generated taxonomies.
+
+---
+
+### LITE Evaluation
+
+```
+LITE_eval/
+```
+
+Contains prompts, generated responses, and evaluation summaries for the LITE benchmark.
+
+---
+
+# Ablation Studies
+
+The repository contains all ablation experiments reported in the paper, including
+
+- validation strategy comparison
+- threshold selection
+- context construction comparison
+
+located in
+
+```
+ablation_study/
+```
+
+---
+
+# Running ReLTEx
+
+### Train the classifier on the seed taxonomy
+
+```bash
+python train_taxonomy_edge_classifier_with_path.py
+```
+
+### Run taxonomy expansion
+
+```bash
+python ReLTEx.py ...
+```
+
+  year={2026}
+}
+```
