@@ -1,5 +1,5 @@
 """
-Prepare SemEval-style taxonomy expansion data for Taxoria+.
+Prepare SemEval-style taxonomy expansion data for ReLTEx.
 
 Input format (.taxo):
     relation_id<TAB>child<TAB>parent
@@ -18,7 +18,7 @@ Main behavior:
     - Target exactly int(total_nodes * test_ratio) hidden test nodes
     - Use sibling-aware selection so parents keep at least `min_visible_siblings`
     - Optionally cap hidden children per parent with `max_hidden_per_parent`
-    - Convert graph -> tree JSON for Taxoria
+    - Convert graph -> tree JSON for ReLTEx
     - Duplicate multi-parent nodes when converting DAGs to trees
 """
 
@@ -298,7 +298,7 @@ def prepare_one(
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("taxo_files", nargs="+", type=Path)
-    parser.add_argument("--output-dir", type=Path, default=Path("prepared_taxoria"))
+    parser.add_argument("--output-dir", type=Path, default=Path("prepared_ReLTEx"))
     parser.add_argument("--test-ratio", type=float, default=0.2)
     parser.add_argument("--min-visible-siblings", type=int, default=1)
     parser.add_argument(
