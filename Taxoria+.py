@@ -268,7 +268,7 @@ def enrich_taxonomy_with_llm(
         existing_children_str = ", ".join(existing_children) if existing_children else "None"
         siblings_str = ", ".join(siblings) if siblings else "None"
 
-        prompt = f """
+        prompt = f"""
 You are expanding a taxonomy.
 
 Current node: {target_name}
