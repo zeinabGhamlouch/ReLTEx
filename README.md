@@ -1,6 +1,6 @@
-# Taxoria+
+# ReLTEx
 
-Taxoria+ is a framework for reliable taxonomy expansion using Large Language Models (LLMs) combined with structure-aware validation mechanisms.
+ReLTEx is a framework for ReLiable Taxonomy Expansion using Large Language Models (LLMs) combined with structure-aware validation mechanisms.
 
 The framework extends an initial seed taxonomy by generating candidate child concepts through LLM prompting, validating generated relations using multiple validation strategies, and controlling recursive expansion through adaptive stopping criteria.
 
@@ -20,7 +20,7 @@ While modern LLMs are capable of generating semantically relevant concepts, dire
 - Instance-type confusion
 - Uncontrolled recursive growth
 
-Taxoria+ addresses these limitations through a hybrid pipeline that combines:
+ReLTEx addresses these limitations through a hybrid pipeline that combines:
 
 1. LLM-based candidate generation
 2. Structure-aware validation
@@ -46,7 +46,7 @@ Taxoria+ addresses these limitations through a hybrid pipeline that combines:
 
 ## Pipeline
 
-The Taxoria+ pipeline follows the workflow below:
+The ReLTEx pipeline follows the workflow below:
 
 ```text
 Seed Taxonomy
@@ -77,7 +77,7 @@ This helps the LLM generate contextually appropriate subclasses rather than isol
 
 ## Adaptive Expansion Control
 
-Taxoria+ dynamically controls recursive expansion to prevent uncontrolled taxonomy growth.
+ReLTEx dynamically controls recursive expansion to prevent uncontrolled taxonomy growth.
 
 Branches are terminated when:
 
