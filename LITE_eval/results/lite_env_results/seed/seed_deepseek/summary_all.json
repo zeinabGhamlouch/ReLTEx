@@ -1,0 +1,20 @@
+{
+  "SCA":{
+    "metric": "SCA",
+    "file": "task_score0.xlsx",
+    "average_score": 6.8,
+    "num_prompts": 59
+  },
+  "HRR": {
+    "metric": "HRR",
+    "file": "task_score1.xlsx",
+    "average_score": 7.4375,
+    "num_prompts": 59
+  },
+  "HRE_HRI": {
+    "metric": "HRE_HRI",
+    "file": "task_score2.xlsx",
+    "average_score": 7.036269430051814,
+    "num_prompts": 59
+  }
+}

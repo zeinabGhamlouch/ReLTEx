@@ -1,0 +1,454 @@
+Folder PATH listing
+Volume serial number is 00000034 D2AE:01A3
+C:.
+|   .gitignore
+|   prepare_human_eval_sample.py
+|   README.md
+|   ReLTEx.py
+|   repo_structure.txt
+|   train_taxonomy_edge_classifier_with_path.py
+|   
++---ablation_study
+|   +---context_validator_ablation_outputs
+|   |   +---full_taxonomy
+|   |   |       expanded_classifier_path.json
+|   |   |       expanded_llm_judge.json
+|   |   |       expanded_raw.json
+|   |   |       expanded_semantic_contextual.json
+|   |   |       expanded_semantic_parent_only.json
+|   |   |       shared_generation_eval_log.json
+|   |   |       
+|   |   +---local
+|   |   |       expanded_classifier_path.json
+|   |   |       expanded_llm_judge.json
+|   |   |       expanded_raw.json
+|   |   |       expanded_semantic_contextual.json
+|   |   |       expanded_semantic_parent_only.json
+|   |   |       shared_generation_eval_log.json
+|   |   |       
+|   |   \---parent_subtree
+|   |           expanded_classifier_path.json
+|   |           expanded_llm_judge.json
+|   |           expanded_raw.json
+|   |           expanded_semantic_contextual.json
+|   |           expanded_semantic_parent_only.json
+|   |           shared_generation_eval_log.json
+|   |           
+|   \---threshold_sweep
+|       |   evaluate_threshold_accuracy.py
+|       |   evaluate_threshold_softrecall.py
+|       |   expanded_classifier_with_path_t0p85.json
+|       |   expanded_classifier_with_path_t0p9.json
+|       |   expanded_classifier_with_path_t0p95.json
+|       |   expanded_semantic_v1_parent_only_t0p83.json
+|       |   expanded_semantic_v1_parent_only_t0p85.json
+|       |   expanded_semantic_v1_parent_only_t0p87.json
+|       |   expanded_semantic_v2_contextual_t0p83.json
+|       |   expanded_semantic_v2_contextual_t0p85.json
+|       |   expanded_semantic_v2_contextual_t0p87.json
+|       |   threshold_sweep_summary.json
+|       |   
+|       +---accuracy_results
+|       |       accuracy_classifier_with_path_t0p85.json
+|       |       accuracy_classifier_with_path_t0p9.json
+|       |       accuracy_classifier_with_path_t0p95.json
+|       |       accuracy_semantic_v1_parent_only_t0p83.json
+|       |       accuracy_semantic_v1_parent_only_t0p85.json
+|       |       accuracy_semantic_v1_parent_only_t0p87.json
+|       |       accuracy_semantic_v2_contextual_t0p83.json
+|       |       accuracy_semantic_v2_contextual_t0p85.json
+|       |       accuracy_semantic_v2_contextual_t0p87.json
+|       |       threshold_accuracy_summary.csv
+|       |       threshold_accuracy_summary.json
+|       |       
+|       \---softrecall_results
+|               softrecall_classifier_with_path_t0p85.json
+|               softrecall_classifier_with_path_t0p9.json
+|               softrecall_classifier_with_path_t0p95.json
+|               softrecall_semantic_v1_parent_only_t0p83.json
+|               softrecall_semantic_v1_parent_only_t0p85.json
+|               softrecall_semantic_v1_parent_only_t0p87.json
+|               softrecall_semantic_v2_contextual_t0p83.json
+|               softrecall_semantic_v2_contextual_t0p85.json
+|               softrecall_semantic_v2_contextual_t0p87.json
+|               threshold_softrecall_summary.csv
+|               threshold_softrecall_summary.json
+|               
++---Evaluation_metrics
+|       Accuracy-Recall@k.py
+|       MRR.py
+|       softRecall.py
+|       WuP.py
+|       
++---human_eval_samples
+|   +---schema_org
+|   |       metadata.json
+|   |       model1_samples.json
+|   |       model2_samples.json
+|   |       model3_samples.json
+|   |       model4_samples.json
+|   |       sampled_parents.json
+|   |       
+|   \---semeval_env
+|           metadata.json
+|           model1_samples.json
+|           model2_samples.json
+|           model3_samples.json
+|           model4_samples.json
+|           sampled_parents.json
+|           
++---LITE_eval
+|   +---prompts_predicted_env
+|   |   +---llama3-2
+|   |   |       task_score0.xlsx
+|   |   |       task_score1.xlsx
+|   |   |       task_score2.xlsx
+|   |   |       
+|   |   \---mistral
+|   |           task_score0.xlsx
+|   |           task_score1.xlsx
+|   |           task_score2.xlsx
+|   |           
+|   +---prompts_predicted_schema
+|   |       task_score0.xlsx
+|   |       task_score1.xlsx
+|   |       task_score2.xlsx
+|   |       
+|   +---prompts_seed_env
+|   |       task_score0.xlsx
+|   |       task_score1.xlsx
+|   |       task_score2.xlsx
+|   |       
+|   +---prompts_seed_schema
+|   |       task_score0.xlsx
+|   |       task_score1.xlsx
+|   |       task_score2.xlsx
+|   |       
+|   \---results
+|       +---lite_env_results
+|       |   +---expanded_mistral
+|       |   |   +---judge_llama3-2
+|       |   |   |       summary_all.json
+|       |   |   |       
+|       |   |   \---judge_qwen3
+|       |   |           summary_all.json
+|       |   |           
+|       |   \---seed
+|       |       +---seed_deepseek
+|       |       +---seed_llama3.2
+|       |       |       summary_all.json
+|       |       |       
+|       |       \---seed_qwen3
+|       |               summary_all.json
+|       |               
+|       \---lite_schema_results
+|           +---expanded_mistral
+|           \---seed
+|               +---judge_llama3-2
+|               |       summary_all.json
+|               |       
+|               \---judge_qwen3
+|                       summary_all.json
+|                       
++---schema.org
+|   +---enriched_for_masked
+|   |   +---deepseekr18b
+|   |   |   +---round1
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round2
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round3
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round4
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round5
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   \---round6
+|   |   |           classifier_only_eval_log.json
+|   |   |           expanded_classifier_path.json
+|   |   |           
+|   |   +---gpt-oss
+|   |   |   +---round1
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round2
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round3
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round4
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round5
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   \---round6
+|   |   |           classifier_only_eval_log.json
+|   |   |           expanded_classifier_path.json
+|   |   |           
+|   |   +---llama3.2
+|   |   |   +---round1
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round2
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round3
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round4
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round5
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   \---round6
+|   |   |           classifier_only_eval_log.json
+|   |   |           expanded_classifier_path.json
+|   |   |           
+|   |   +---mistral7b
+|   |   |   +---round1
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round2
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round3
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round4
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   +---round5
+|   |   |   |       classifier_only_eval_log.json
+|   |   |   |       expanded_classifier_path.json
+|   |   |   |       
+|   |   |   \---round6
+|   |   |           classifier_only_eval_log.json
+|   |   |           expanded_classifier_path.json
+|   |   |           
+|   |   \---qwen3
+|   |       +---round1
+|   |       |       classifier_only_eval_log.json
+|   |       |       expanded_classifier_path.json
+|   |       |       
+|   |       +---round2
+|   |       |       classifier_only_eval_log.json
+|   |       |       expanded_classifier_path.json
+|   |       |       
+|   |       +---round3
+|   |       |       classifier_only_eval_log.json
+|   |       |       expanded_classifier_path.json
+|   |       |       
+|   |       +---round4
+|   |       |       classifier_only_eval_log.json
+|   |       |       expanded_classifier_path.json
+|   |       |       
+|   |       +---round5
+|   |       |       classifier_only_eval_log.json
+|   |       |       expanded_classifier_path.json
+|   |       |       
+|   |       \---round6
+|   |               classifier_only_eval_log.json
+|   |               expanded_classifier_path.json
+|   |               
+|   +---full_pipeline_mistral
+|   |       schema_org_classifier_decisions_mistral.json
+|   |       schema_org_mistral_classifier.json
+|   |       
+|   +---raw_data
+|   |       prepare_schema_org_split.py
+|   |       schema_org.json
+|   |       
+|   \---split_data
+|           schema_org_gold_edges.tsv
+|           schema_org_gold_tree.json
+|           schema_org_hidden_test.jsonl
+|           schema_org_meta.json
+|           schema_org_seed_edges.tsv
+|           schema_org_seed_tree.json
+|           
+\---SemEval
+    +---enriched_for_masked
+    |   +---env-deepseek-r1-8b
+    |   |   +---round1
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round2
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round3
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round4
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round5
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   \---round6
+    |   |           classifier_only_eval_log.json
+    |   |           expanded_classifier_path.json
+    |   |           
+    |   +---env-gpt-oss-20b
+    |   |   +---round1
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round2
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round3
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round4
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round5
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   \---round6
+    |   |           classifier_only_eval_log.json
+    |   |           expanded_classifier_path.json
+    |   |           
+    |   +---env-llama3.2
+    |   |   +---round1
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round2
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round3
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round4
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round5
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   \---round6
+    |   |           classifier_only_eval_log.json
+    |   |           
+    |   +---env-mistral-7b
+    |   |   +---round1
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round2
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round3
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round4
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round5
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   \---round6
+    |   |           classifier_only_eval_log.json
+    |   |           expanded_classifier_path.json
+    |   |           
+    |   +---env-qwen3-8b
+    |   |   +---round1
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round2
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round3
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round4
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   +---round5
+    |   |   |       classifier_only_eval_log.json
+    |   |   |       expanded_classifier_path.json
+    |   |   |       
+    |   |   \---round6
+    |   |           classifier_only_eval_log.json
+    |   |           expanded_classifier_path.json
+    |   |           
+    |   \---sci-llama3.2
+    |       +---round1
+    |       |       classifier_only_eval_log.json
+    |       |       expanded_classifier_path.json
+    |       |       
+    |       +---round2
+    |       |       classifier_only_eval_log.json
+    |       |       expanded_classifier_path.json
+    |       |       
+    |       +---round3
+    |       |       classifier_only_eval_log.json
+    |       |       expanded_classifier_path.json
+    |       |       
+    |       \---round4
+    |               classifier_only_eval_log.json
+    |               expanded_classifier_path.json
+    |               
+    +---full_pipeline_mistral
+    |       semeval_classifier_decisions_mistral.json
+    |       semeval_mistral_classifier.json
+    |       
+    +---raw_data
+    |       environment_eurovoc_en.taxo
+    |       prepare_taxonomies.py
+    |       
+    \---split_data
+            environment_eurovoc_en_gold_edges.tsv
+            environment_eurovoc_en_gold_tree.json
+            environment_eurovoc_en_hidden_test.jsonl
+            environment_eurovoc_en_meta.json
+            environment_eurovoc_en_seed_edges.tsv
+            environment_eurovoc_en_seed_tree.json
+            

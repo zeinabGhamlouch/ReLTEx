@@ -1,0 +1,596 @@
+{
+  "annotator": "Pablo",
+  "sample_set": "model1env",
+  "exported_at": "07/07/2026 12:54:16",
+  "total_items": 12,
+  "metric_definitions": {
+    "hierarchical_correctness": "Percentage of generated nodes marked as valid direct children of the shown parent.",
+    "granularity_consistency": "Percentage of generated nodes marked as having the correct abstraction level relative to sibling nodes.",
+    "non_redundancy": "Percentage of generated nodes marked as semantically distinct from existing and generated siblings.",
+    "exact_recovery": "Among recovery-case generated nodes, percentage marked as exactly matching a hidden gold child.",
+    "semantic_recovery": "Among recovery-case generated nodes, percentage marked as semantically close to a hidden gold child.",
+    "valid_novel_enrichment": "Automatically derived as nodes marked as valid children with correct granularity and non-redundancy, excluding exact and semantic recovery cases."
+  },
+  "summary": {
+    "counts": {
+      "totalSamples": 12,
+      "touchedSamples": 12,
+      "totalGenerated": 56,
+      "totalGranularityCandidates": 56,
+      "totalNonRedundancyCandidates": 56,
+      "totalRecoveryCandidates": 10,
+      "validChildCount": 55,
+      "granularityCount": 50,
+      "nonRedundantCount": 45,
+      "exactRecoveryCount": 2,
+      "semanticRecoveryCount": 2,
+      "validNovelCount": 43
+    },
+    "percentages": {
+      "validChildPct": 98,
+      "granularityConsistencyPct": 89,
+      "nonRedundancyPct": 80,
+      "exactRecoveryPct": 20,
+      "semanticRecoveryPct": 20,
+      "validNovelPct": 77
+    }
+  },
+  "annotations": [
+    {
+      "item_id": "item_1",
+      "parent": "storage of waste",
+      "path_to_parent": "environment > waste management > storage of waste",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "above ground storage of waste": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "hazardous waste storage": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "dry waste storage": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "chemical waste storage": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "waste oil storage": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_2",
+      "parent": "ecosystem",
+      "path_to_parent": "environment > physical environment > ecosystem",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "freshwater ecosystem": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "grassland ecosystem": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "coral reef ecosystem": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "alpine ecosystem": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "tundra ecosystem": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_3",
+      "parent": "polar region",
+      "path_to_parent": "environment > geophysical environment > polar region",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "Svalbard": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Norway's northern territories": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Arctic Ocean": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "Yukon Territory": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Greenland": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_4",
+      "parent": "marine pollution",
+      "path_to_parent": "environment > pollution > water pollution > marine pollution",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "chemical contamination": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "overfishing": {
+          "correct_direct_child": false,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "waste dumping": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "oil spills": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "plastic pollution": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_5",
+      "parent": "emission trading",
+      "path_to_parent": "environment > climate change policy > emission trading",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "Emissions Reduction Fund": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Voluntary Emissions Trading": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Clean Energy Standard": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Greenhouse Gas Emission Offsetting": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Carbon Credit Scheme": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_6",
+      "parent": "electromagnetic interference",
+      "path_to_parent": "environment > nuisance > electromagnetic interference",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "radio frequency pollution": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "electromagnetic radiation types": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "interference patterns": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "signal attenuation": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "electromagnetic shielding": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_7",
+      "parent": "climate change policy",
+      "path_to_parent": "environment > climate change policy",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "international climate policy frameworks": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "climate change mitigation strategies": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "carbon pricing mechanism": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "national climate adaptation targets": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "greenhouse gas standards": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_8",
+      "parent": "waste",
+      "path_to_parent": "environment > waste",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "aquatic waste": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "mineral waste": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "construction waste": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "food waste": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "plastic waste": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_9",
+      "parent": "natural resources",
+      "path_to_parent": "environment > natural resources",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "mineral resources": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "forest products": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "peat resources": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "biofuels": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "soil resources": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_10",
+      "parent": "climate change",
+      "path_to_parent": "environment > degradation of the environment > climate change",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "ecosystem disruption": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "sea level rise": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "atmospheric pollution": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "extreme weather events": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "glacier melting": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_11",
+      "parent": "nuisance",
+      "path_to_parent": "environment > nuisance",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "odors, visual pollution, unsightly structures, waste, waterborne contamination": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_12",
+      "parent": "pollution control",
+      "path_to_parent": "environment > pollution control measures > pollution control",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "toxic substance regulation": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "chemical waste disposal": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "atmospheric purification": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "emission reduction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "waste management": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    }
+  ]
+}

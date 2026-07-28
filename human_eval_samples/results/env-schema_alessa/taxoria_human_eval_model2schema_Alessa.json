@@ -1,0 +1,1903 @@
+{
+  "annotator": "Alessa",
+  "sample_set": "model2schema",
+  "exported_at": "24/07/2026 14:10:04",
+  "total_items": 40,
+  "metric_definitions": {
+    "hierarchical_correctness": "Percentage of generated nodes marked as valid direct children of the shown parent.",
+    "granularity_consistency": "Percentage of generated nodes marked as having the correct abstraction level relative to sibling nodes.",
+    "non_redundancy": "Percentage of generated nodes marked as semantically distinct from existing and generated siblings.",
+    "exact_recovery": "Among recovery-case generated nodes, percentage marked as exactly matching a hidden gold child.",
+    "semantic_recovery": "Among recovery-case generated nodes, percentage marked as semantically close to a hidden gold child.",
+    "valid_novel_enrichment": "Automatically derived as nodes marked as valid children with correct granularity and non-redundancy, excluding exact and semantic recovery cases."
+  },
+  "summary": {
+    "counts": {
+      "totalSamples": 40,
+      "touchedSamples": 39,
+      "totalGenerated": 188,
+      "totalGranularityCandidates": 188,
+      "totalNonRedundancyCandidates": 188,
+      "totalRecoveryCandidates": 105,
+      "validChildCount": 183,
+      "granularityCount": 170,
+      "nonRedundantCount": 181,
+      "exactRecoveryCount": 9,
+      "semanticRecoveryCount": 15,
+      "validNovelCount": 150
+    },
+    "percentages": {
+      "validChildPct": 97,
+      "granularityConsistencyPct": 90,
+      "nonRedundancyPct": 96,
+      "exactRecoveryPct": 9,
+      "semanticRecoveryPct": 14,
+      "validNovelPct": 80
+    }
+  },
+  "annotations": [
+    {
+      "item_id": "item_1",
+      "parent": "MedicalGuideline",
+      "path_to_parent": "Thing > MedicalEntity > MedicalGuideline",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "MedicalGuidelineAdministration": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MedicalGuidelineMonitoring": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MedicalGuidelinePrecaution": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_2",
+      "parent": "AddAction",
+      "path_to_parent": "Thing > Action > UpdateAction > AddAction",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {}
+    },
+    {
+      "item_id": "item_3",
+      "parent": "SoftwareApplication",
+      "path_to_parent": "Thing > CreativeWork > SoftwareApplication",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "PuzzleGame": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MobileGame": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "SimulationGame": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "StrategyGame": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "RolePlayingGame": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_4",
+      "parent": "CommunicateAction",
+      "path_to_parent": "Thing > Action > InteractAction > CommunicateAction",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "GiveInstruction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ShareInformation": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "MakeRequest": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_5",
+      "parent": "MedicalStudy",
+      "path_to_parent": "Thing > MedicalEntity > MedicalStudy",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "EpidemiologicStudy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "CohortStudy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "CrossSectionalSurvey": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "NestedCaseControlStudy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "LongitudinalMedicalStudy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_6",
+      "parent": "TherapeuticProcedure",
+      "path_to_parent": "Thing > MedicalEntity > MedicalProcedure > TherapeuticProcedure",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "OccupationalTherapy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "DentalProcedures": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "PhysicalTherapy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SpeechTherapy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "PsychologicalTherapy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_7",
+      "parent": "MedicalClinic",
+      "path_to_parent": "Thing > Organization > LocalBusiness > MedicalBusiness > MedicalClinic",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "CardiologyClinic": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "OphthalmologyClinic": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "PediatricClinic": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "NeurologyClinic": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "DermatologyClinic": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_8",
+      "parent": "QuantitativeValue",
+      "path_to_parent": "Thing > Intangible > StructuredValue > QuantitativeValue",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "MeasurementResult": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "QuantityValue": {
+          "correct_direct_child": false,
+          "correct_granularity": false,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "CostEstimate": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ProductRating": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "TestScore": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_9",
+      "parent": "GovernmentOffice",
+      "path_to_parent": "Thing > Place > LocalBusiness > GovernmentOffice",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "public works office": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "fire department station": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "city hall": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "municipal hall": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "townhall": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_10",
+      "parent": "NonprofitType",
+      "path_to_parent": "Thing > Intangible > Enumeration > NonprofitType",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "EuropeNonprofitType": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "AustraliaNonprofitType": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "CanadaNonprofitType": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SouthAmericaNonprofitType": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "AsiaNonprofitType": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_11",
+      "parent": "NewsArticle",
+      "path_to_parent": "Thing > CreativeWork > Article > NewsArticle",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "AnalysisNewsArticle": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "InvestigativeNewsArticle": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "OpinionNewsArticle": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "BreakingNewsArticle": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "FeatureNewsArticle": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_12",
+      "parent": "Episode",
+      "path_to_parent": "Thing > CreativeWork > Episode",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "DigitalShort": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Anime": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "WebSeries": {
+          "correct_direct_child": false,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "StandUpComedySpecial": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "DocumentaryFilm": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_13",
+      "parent": "PerformingGroup",
+      "path_to_parent": "Thing > Organization > PerformingGroup",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "OperaCompany": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "DramaTroupe": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "CommunityBand": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SymphonyOrchestra": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "FolkMusicEnsemble": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_14",
+      "parent": "MediaGallery",
+      "path_to_parent": "Thing > CreativeWork > WebPage > CollectionPage > MediaGallery",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "MusicPlaylist": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "AudioGallery": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "VideoGallery": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "PhotoAlbum": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "PodcastCollection": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_15",
+      "parent": "BodyOfWater",
+      "path_to_parent": "Thing > Place > Landform > BodyOfWater",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "Lagoon": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Swamp": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Fjord": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Marsh": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "River": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_16",
+      "parent": "BroadcastService",
+      "path_to_parent": "Thing > Intangible > Service > BroadcastService",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "InternetPodcast": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "InternetLiveStream": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SatelliteTV": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "FTA BroadcastService": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "TelevisionBroadcastService": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_17",
+      "parent": "Quantity",
+      "path_to_parent": "Thing > Intangible > Quantity",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "Pressure": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Mass": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "Displacement": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Angular Velocity": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Velocity": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_18",
+      "parent": "LegalService",
+      "path_to_parent": "Thing > Place > LocalBusiness > LegalService",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "Arbitrator": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Mediator": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Patent Attorney": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "Lawyer": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Paralegal": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_19",
+      "parent": "StatusEnumeration",
+      "path_to_parent": "Thing > Intangible > Enumeration > StatusEnumeration",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "CloudStorageStatus": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "EventParticipationStatus": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SoftwareFeatureStatus": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "DocumentStatus": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "IoTDeviceStatus": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_20",
+      "parent": "Physician",
+      "path_to_parent": "Thing > Place > LocalBusiness > MedicalBusiness > Physician",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "Cardiologist": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "OrthopedicSurgeon": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Pediatrician": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Dermatologist": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Surgeon": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_21",
+      "parent": "AssessAction",
+      "path_to_parent": "Thing > Action > AssessAction",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "EvaluateAction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ApproveAction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "DetermineAction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "RejectAction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "PrioritizeAction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_22",
+      "parent": "HealthAndBeautyBusiness",
+      "path_to_parent": "Thing > Organization > LocalBusiness > HealthAndBeautyBusiness",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "ManicureService": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "TattooStudio": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MassageParlour": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SpaTreatmentCenter": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_23",
+      "parent": "MedicalEntity",
+      "path_to_parent": "Thing > MedicalEntity",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "PatientMonitoringOutcome": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "InvasiveDiagnosticTest": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SurgicalApproachTerm": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "TreatmentAdherenceCategory": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MedicalDiseaseClassification": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_24",
+      "parent": "BankAccount",
+      "path_to_parent": "Thing > Intangible > Service > FinancialProduct > BankAccount",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "BusinessAccount": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "TransactionAccount": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MoneyMarketAccount": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ForeignCurrencyAccount": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "JointAccount": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_25",
+      "parent": "OrganizationRole",
+      "path_to_parent": "Thing > Intangible > Role > OrganizationRole",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "CustomerServiceRole": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ManagerRole": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ConsultantRole": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MentorRole": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "InternshipRole": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_26",
+      "parent": "QualitativeValue",
+      "path_to_parent": "Thing > Intangible > Enumeration > QualitativeValue",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "SoundVolumeLevel": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "FlavorIntensityGrade": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MotionDirectionDegree": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SurfaceTextureType": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ColorSpecification": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_27",
+      "parent": "Intangible",
+      "path_to_parent": "Thing > Intangible",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "DigitalCredential": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "VehicleConfiguration": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "VirtualCurrency": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ItemCollection": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": false,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "UsagePattern": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_28",
+      "parent": "PhysicalActivity",
+      "path_to_parent": "Thing > MedicalEntity > LifestyleModification > PhysicalActivity",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "WaterBasedPhysicalActivity": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ChildGymnastics": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "StrengthTraining": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "IntervalTraining": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_29",
+      "parent": "Room",
+      "path_to_parent": "Thing > Place > Accommodation > Room",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "Bedroom": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "LaundryRoom": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "LivingRoom": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Bathroom": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "Kitchenette": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_30",
+      "parent": "SportsActivityLocation",
+      "path_to_parent": "Thing > Organization > LocalBusiness > SportsActivityLocation",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "HorseRidingCenter": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "IceSportsArena": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ShootingRange": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "WrestlingVenue": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SkatePark": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_31",
+      "parent": "Offer",
+      "path_to_parent": "Thing > Intangible > Offer",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "OfferForService": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "OfferForSale": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "OfferForDigitalAsset": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SubscriptionOffer": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "DonationOffer": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_32",
+      "parent": "Physician",
+      "path_to_parent": "Thing > Organization > LocalBusiness > MedicalBusiness > Physician",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "OnCallPhysician": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ContractualPhysician": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "AssistantPhysician": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ClinicOwnerPhysician": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "StaffPhysician": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_33",
+      "parent": "LoanOrCredit",
+      "path_to_parent": "Thing > Intangible > Service > FinancialProduct > LoanOrCredit",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "PersonalLoan": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MortgageLoan": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "AutoLoan": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "StudentLoan": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "BusinessLoan": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_34",
+      "parent": "PlanAction",
+      "path_to_parent": "Thing > Action > OrganizeAction > PlanAction",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "TaskSequencePlanAction": {
+          "correct_direct_child": false,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ScopeDefineAction": {
+          "correct_direct_child": false,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "SubtaskSpecificationAction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "StrategyFormulateAction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MeetingPlanAction": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_35",
+      "parent": "CreativeWorkSeason",
+      "path_to_parent": "Thing > CreativeWork > CreativeWorkSeason",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "MusicPerformanceEventSeason": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "MovieSeriesSeason": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "WebSeriesSeason": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "GameShowSeason": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "BookSeriesArc": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_36",
+      "parent": "MedicalTherapy",
+      "path_to_parent": "Thing > MedicalEntity > MedicalProcedure > TherapeuticProcedure > MedicalTherapy",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "Immunotherapy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "PhysicalTherapy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "Chemotherapy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "OccupationalTherapy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        },
+        "RadiationTherapy": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": true,
+          "semantic_gold_recovery": true,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_37",
+      "parent": "MedicalOrganization",
+      "path_to_parent": "Thing > Organization > MedicalOrganization",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "HealthcareSystem": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "HomeHealthOrganization": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "TelemedicineProvider": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "PalliativeCareCenter": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "AcademicMedicalCenter": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_38",
+      "parent": "LegalService",
+      "path_to_parent": "Thing > Organization > LocalBusiness > LegalService",
+      "evaluation_type": "recovery",
+      "has_existing_children": true,
+      "node_votes": {
+        "ImmigrationLegalConsultant": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "CorporateComplianceManager": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "RealEstateAttorney": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "IntellectualPropertyLawyer": {
+          "correct_direct_child": true,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_39",
+      "parent": "Enumeration",
+      "path_to_parent": "Thing > Intangible > Enumeration",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "CurrencyEnumeration": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "AgeRangeEnumeration": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "DurationEnumeration": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "ColorEnumeration": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "EducationLevelEnumeration": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    },
+    {
+      "item_id": "item_40",
+      "parent": "PaymentCard",
+      "path_to_parent": "Thing > Intangible > PaymentMethod > PaymentCard",
+      "evaluation_type": "novel_enrichment",
+      "has_existing_children": true,
+      "node_votes": {
+        "ATMCard": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "StoredValueCard": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "GiftCard": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "DebitCard": {
+          "correct_direct_child": true,
+          "correct_granularity": true,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        },
+        "LoyaltyCard": {
+          "correct_direct_child": false,
+          "correct_granularity": false,
+          "non_redundant": true,
+          "exact_gold_recovery": false,
+          "semantic_gold_recovery": false,
+          "comment": ""
+        }
+      }
+    }
+  ]
+}
