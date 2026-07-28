@@ -1,4 +1,4 @@
-# ReLTEx: ReLiable Taxonomy Expansion with Large Language Models
+# ReLTEx: Reliable LLM-Based Taxonomy Expansion
 
 > Official implementation of **ReLTEx**, a framework for structure-aware taxonomy expansion using Large Language Models.
 
@@ -91,12 +91,12 @@ Each generated concept is validated before being inserted into the taxonomy, sub
 
 ReLTEx provides multiple validation strategies that can be used independently or compared experimentally.
 
-| Validator | Description |
-|-----------|-------------|
-| Semantic Similarity | Filters candidates using embedding similarity |
+| Validator                | Description                                                 |
+| ------------------------ | ----------------------------------------------------------- |
+| Semantic Similarity      | Filters candidates using embedding similarity               |
 | Context-aware Similarity | Incorporates surrounding taxonomy context during validation |
-| LLM-as-a-Judge | Uses an LLM to verify parent-child relations |
-| Path-aware Classifier | Binary classifier trained on taxonomy paths |
+| LLM-as-a-Judge           | Uses an LLM to verify parent-child relations                |
+| Path-aware Classifier    | Binary classifier trained on taxonomy paths                 |
 
 ---
 
