@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 from __future__ import annotations
 
 import csv
@@ -7,7 +9,10 @@ from pathlib import Path
 from typing import Any
 
 
+# ============================================================
 # CONFIGURATION
+# ============================================================
+
 BASE_DIR = Path(__file__).resolve().parent
 
 ANNOTATOR_FOLDERS = {
@@ -40,7 +45,10 @@ RECOVERY_ONLY_CRITERIA = {
     "semantic_gold_recovery",
 }
 
+
+# ============================================================
 # HELPERS
+# ============================================================
 
 def normalize_text(value: Any) -> str:
     return " ".join(str(value).strip().split())
@@ -282,7 +290,10 @@ def write_csv(
         writer.writerows(rows)
 
 
+# ============================================================
 # MAIN
+# ============================================================
+
 def main() -> int:
     try:
         files_by_annotator = {
