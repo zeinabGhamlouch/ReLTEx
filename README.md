@@ -17,7 +17,7 @@ The repository contains the complete implementation used in our paper, including
   - Context-aware Semantic Validation
   - LLM-as-a-Judge
   - Path-aware Relation Classifier
-- Adaptive expansion stopping
+- Recursive expansion stopping
 - Automatic, human, and LITE evaluation
 - Support for multiple LLMs through Ollama
 
@@ -74,7 +74,7 @@ LLM Candidate Generation
 Structure-aware Validation
       │
       ▼
-Adaptive Expansion
+Recursive Expansion
       │
       ▼
 Expanded Taxonomy
@@ -163,7 +163,7 @@ Contains anonymized samples used for manual assessment of generated taxonomies.
 LITE_eval/
 ```
 
-Contains prompts, generated responses, and evaluation summaries for the LITE benchmark.
+Contains prompts and evaluation summaries for the LITE benchmark.
 
 ---
 
