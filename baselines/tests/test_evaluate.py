@@ -1,6 +1,10 @@
 import math
 from pathlib import Path
+import sys
 import unittest
+
+BASELINES = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(BASELINES))
 
 from evaluate import DATASETS, DAG, METRICS, METHODS, ROUNDS, aggregate, normalize_pairs, read, score
 
@@ -38,7 +42,7 @@ class HarmonizedEvaluationTests(unittest.TestCase):
                                           ("b", "GOLD")], self.dag.depth), {("a", "gold"), ("b", "gold")})
 
     def test_environment_spelling_regression(self):
-        bundle = Path(__file__).resolve().parent / "local"
+        bundle = BASELINES / "local"
         if not bundle.is_dir():
             self.skipTest("Local frozen evaluation historical fixture is unavailable")
         evidence = read(bundle / "visible/environment-round4-spelling.json")

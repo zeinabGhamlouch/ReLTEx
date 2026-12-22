@@ -1,7 +1,11 @@
 """Test portable dispatch, gold boundary and frozen evaluation bundle interoperability."""
 from pathlib import Path
 import tempfile
+import sys
 import unittest
+
+BASELINES = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(BASELINES))
 
 from evaluate import digest, read, verified_bundle
 from execute import assemble, prepare
@@ -28,7 +32,7 @@ class PortableAdapterTests(unittest.TestCase):
                 resolve_plan(spec, root, Path("python"), inputs)
 
     def test_frozen_visible_and_overlay(self):
-        local = Path(__file__).resolve().parent / "local"
+        local = BASELINES / "local"
         if not (local / "manifest.json").is_file():
             self.skipTest("Authorized local frozen evaluation bundle unavailable")
         with tempfile.TemporaryDirectory() as name:
