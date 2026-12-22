@@ -1,33 +1,56 @@
-# ReLTEx baseline reproduction
+# ReLTEx Baseline Reproduction
 
-This package contains configurations, input preparation, prediction adapters, and evaluation for masked taxonomy expansion on SemEval-2016 Environment and Schema.org.
+This directory contains the experimental configurations, input preparation scripts, prediction adapters, and evaluation code for the baselines evaluated on SemEval-2016 Environment and Schema.org.
 
-- [TaxoExpan](taxoexpan/README.md), [TEMP](temp/README.md), [TaxoBell](taxobell/README.md), and [CodeTaxo](codetaxo/README.md) attach candidates from the same historical Mistral:7B pools used by ReLTEx, before classifier validation.
-- [Taxoria](taxoria/README.md) generates its own candidates. Its rounds are independent of the shared pools.
+## Baselines
 
-Each dataset uses one fixed mask across six rounds. The evaluator measures exact parent?child recall, SoftRecall under the gold parent, and overall Wu?Palmer similarity on the visible DAG. Results are means and sample standard deviations across rounds. Keep the hidden relations outside preparation, training, and inference.
+- [TaxoExpan](taxoexpan/README.md)
+- [TEMP](temp/README.md)
+- [TaxoBell](taxobell/README.md)
+- [CodeTaxo](codetaxo/README.md)
+- [Taxoria](taxoria/README.md)
 
-## Verify the reported results
+TaxoExpan, TEMP, TaxoBell, and CodeTaxo attach candidates from the same Mistral:7B candidate pools used by ReLTEx before classifier validation. Taxoria generates its own candidates independently.
 
-From the repository root, use Python 3.11 or later and choose a new output directory. No model or external dependency is needed for these checks.
+## Experimental Setup
+
+For each dataset, the same mask is used across six experimental rounds. Performance is evaluated using exact Recall, SoftRecall, and overall Wu–Palmer similarity. Results are reported as means and sample standard deviations across rounds.
+
+SoftRecall uses a cosine similarity threshold of 0.85 and considers only predictions placed under the gold parent.
+
+## Reported Results
+
+To verify the reported results and generate the corresponding CSV and LaTeX tables, run the following command from the repository root using Python 3.11 or later:
 
 ```console
 python -B baselines/evaluate.py saved --output baseline-saved-results
-python -B -m unittest discover -s baselines/tests -v
 ```
 
-The evaluator verifies the 84 saved round rows and 14 aggregates and writes CSV and LaTeX tables. Two tests require the separate full fixture bundle and skip when it is unavailable.
+No external models or dependencies are required for this step.
 
-## Replay evaluation
+## Replay Evaluation
 
-Obtain the authorized replay bundle and pinned BGE snapshot described in [Asset access](ASSET_ACCESS.md). The verified CPU environment used NumPy 2.4.3, PyTorch 2.11.0+cpu, Transformers 5.4.0, and Sentence Transformers 5.3.0.
+To evaluate saved predictions, use the corresponding replay bundle and BGE model:
 
 ```console
 python -B baselines/evaluate.py placements --bundle REPLAY_BUNDLE --snapshot BGE_SNAPSHOT --output baseline-placement-results
 ```
 
-Placement replay was verified for both datasets. It uses all 52 Environment or 184 Schema.org gold relations per round. SoftRecall uses cosine ? 0.85 and only predictions placed under the gold parent.
+The evaluation uses 52 gold relations for Environment and 184 for Schema.org in each round.
 
-## Run a baseline
+## Running the Baselines
 
-Use the method guides above for native input preparation and prediction export, and [Execution](EXECUTION.md) for stage commands. Native runs require a separate visible-input bundle, compatible upstream source, the experiment-specific runtime, and model assets. Checkpoint inference also needs the accepted weights where applicable. The native input serializers and archived-output adapters were verified. End-to-end native inference, refitting, and fresh generation remain unverified. The exact historical ReLTEx generation and classifier settings are unresolved.
+Follow the instructions in each baseline's directory.
+
+- [Data and External Resources](ASSET_ACCESS.md)
+- [Baseline Execution](EXECUTION.md)
+
+The saved results and prediction evaluation have been verified for both datasets. Full end-to-end reruns using the packaged execution scripts have not yet been verified.
+
+## Tests
+
+```console
+python -B -m unittest discover -s baselines/tests -v
+```
+
+Tests requiring external experimental artifacts are skipped when these artifacts are unavailable.
