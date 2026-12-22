@@ -1,14 +1,18 @@
-# Baseline execution
+# Baseline Execution
 
-Prepare native inputs with the commands in each method?s README. Supply the external runtime and assets listed in [Asset access](ASSET_ACCESS.md). Replace uppercase placeholders with local paths. The stage wrapper prints the command by default. Add `--run` to launch it after provisioning the matching runtime. Use fresh output paths.
+Follow the preparation instructions in each baseline's README and obtain the required resources listed in [Data and External Resources](ASSET_ACCESS.md).
 
-To check exported placements against the frozen results, assemble a replay bundle and run the [evaluator](README.md#replay-evaluation).
+Replace uppercase placeholders with the corresponding local paths. By default, `stage.py` prints the execution command. Add `--run` to execute it. Use a separate output directory for each run.
+
+To evaluate exported predictions against the reference results, prepare a replay bundle:
 
 ```console
 python -B baselines/execute.py METHOD assemble --dataset DATASET --bundle FULL_BUNDLE --native PLACEMENTS.json --output REPLAY_BUNDLE
 ```
 
-`FULL_BUNDLE` is the authorized experimental bundle with matching visible inputs and reference artifacts. A compact evaluation-only bundle cannot supply native inputs.
+Then follow the [evaluation instructions](README.md#replay-evaluation).
+
+`FULL_BUNDLE` must contain the corresponding experimental inputs and reference artifacts.
 
 ## TaxoExpan
 
@@ -80,7 +84,7 @@ python -B baselines/stage.py codetaxo environment verify --runtime RUNTIME --pyt
 
 ## Taxoria
 
-Repeat for rounds 1?6.
+Repeat for rounds 1-6.
 
 
 ### environment
