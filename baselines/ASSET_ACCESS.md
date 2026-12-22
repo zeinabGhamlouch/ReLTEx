@@ -1,0 +1,23 @@
+﻿# Asset access and redistribution
+
+The code package includes the study-specific adapters, configurations, tests, and numerical reference tables. Upstream implementation source, pretrained weights, historical checkpoints, native deployment code, raw predictions, and taxonomy or gold payloads are distributed separately where permission allows.
+
+## Data and replay access
+
+- **Environment.** Obtain the upstream taxonomy from the SemEval-2016 Task 13 English test archive. It identifies Environment as EuroVoc-derived. The organizer’s download does not by itself establish the rights for this exact prepared mask, reference, or derived predictions. [TExEval-2 data and tools](https://alt.qcri.org/semeval2016/task13/index.php?id=data-and-tools)
+- **Schema.org.** The published vocabulary is licensed under CC BY-SA 3.0. For any redistributed derivative, verify the exact source release and preserve applicable attribution, modification notices, and share-alike terms. The exact upstream release mapping for the prepared experiment remains unresolved. [Schema.org terms](https://schema.org/docs/terms.html)
+- **Controlled artifacts.** Request the frozen replay bundle through an approved anonymous artifact channel if one is made available. It contains visible DAGs, frozen placements, gold references, and the evidence required by the numerical replay. Native execution requires a separate visible-input bundle with candidate identities or occurrence schedules as applicable. Public upstream taxonomy downloads cannot reconstruct the historical generated candidate pools. Redistribution clearance remains unresolved for the exact prepared artifacts and generated predictions.
+
+## Source and model acquisition
+
+Fetch upstream source into a separate checkout at the comparison revision in the method’s `protocol.json`. Then run `python -B baselines/execute.py METHOD verify-upstream --checkout CHECKOUT`. The command verifies selected source files. A matching historical revision for every file has not been established.
+
+- **TaxoExpan and Taxoria.** The checked upstream copies use Apache-2.0 and MIT respectively. Preserve their copyright notices and applicable license terms when redistributing covered source. [TaxoExpan](https://github.com/mickeysjm/TaxoExpan) · [Taxoria](https://github.com/zeinabGhamlouch/Taxoria)
+- **TEMP, TaxoBell, and CodeTaxo.** A repository-wide redistribution license was not established for the checked source snapshots. Obtain the upstream files and the historical deployment modules separately under applicable permissions. [TEMP](https://github.com/liu-zichen/TEMP) · [TaxoBell](https://github.com/sahilmishra0012/TaxoBell) · [CodeTaxo](https://github.com/QingkaiZeng/CodeTaxo-official)
+- **Evaluation encoder.** Obtain `BAAI/bge-small-en-v1.5` at `5c38ec7c405ec4b44b94cc5a9bb96e735b38267a`. Verify its files against the replay manifest. Taxoria’s validator uses a separate BGE model. [Pinned SoftRecall encoder](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a)
+- **TaxoExpan assets.** Obtain the 300-dimensional fastText binary or verified derived features. The accepted extraction binary SHA-256 is `14c7167b130056944cbdc37b7451f055867fe9a4e3fed3bbc1ecc0e74f6763ca`. The Schema.org refit checkpoint SHA-256 is `5b6e866d6896f92bfb9ff11120815110c593b8fcc9b7f2dc218ff0281a5cf654`. Request the selected checkpoint bytes and preparation receipts separately. [FastText crawl vectors](https://fasttext.cc/docs/en/crawl-vectors.html)
+- **TEMP and TaxoBell assets.** TEMP Environment records BERT at `86b5e0934494bd15c9632b12f734a8a67f723594`. Check the tokenizer and model inventories for every run. Model weights, refit checkpoints, and selection receipts need separate acquisition. [Recorded BERT snapshot](https://huggingface.co/google-bert/bert-base-uncased/tree/86b5e0934494bd15c9632b12f734a8a67f723594)
+- **CodeTaxo assets.** Acquire CodeLlama at the protocol revision under its model terms. The exact accepted SimCSE snapshot is unresolved. Use the authorized sealed prompt inputs and binding receipts when available. [CodeLlama](https://huggingface.co/codellama/CodeLlama-34b-Instruct-hf) · [Supervised SimCSE](https://huggingface.co/princeton-nlp/sup-simcse-bert-base-uncased)
+- **Taxoria assets.** Obtain the pinned Ollama Mistral manifest and blobs and the original BGE validator snapshot. Use the exact authorized configuration and validate the native runtime’s isolation and serving preflight. [Ollama Mistral](https://ollama.com/library/mistral:7b-instruct-v0.3-q4_K_M) · [Taxoria validator](https://huggingface.co/BAAI/bge-small-en/tree/2275a7bdee235e9b4f01fa73aa60d3311983cfea)
+
+See [dependency closure](DEPENDENCY_CLOSURE.md) for which assets each workflow needs.

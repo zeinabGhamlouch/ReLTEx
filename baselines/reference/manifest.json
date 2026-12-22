@@ -1,0 +1,7 @@
+{
+  "reference": "CodeTaxo Task 6 consolidation",
+  "sha256": {
+    "per_round.csv": "dd53a76dac461e7f80e587e33fcf84ee589fb35cc097ed7e22ddc16e07e04569",
+    "combined_dataset_comparison.csv": "065828eaf69370b8c6a4f87ba2fbf9406849cdba765fe0afd91c0b332dbadb5b"
+  }
+}

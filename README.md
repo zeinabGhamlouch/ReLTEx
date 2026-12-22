@@ -4,7 +4,7 @@
 
 ReLTEx expands existing taxonomies by combining **LLM-based concept generation** with **structure-aware validation**, allowing new concepts to be added recursively while preserving taxonomic consistency. Unlike purely generative approaches, ReLTEx verifies every generated parent-child relation before insertion using semantic, classifier-based, or LLM-based validation strategies.
 
-The repository contains the complete implementation used in our paper, including the expansion pipeline, validation modules, evaluation metrics, human evaluation resources, and ablation studies.
+The repository contains the implementation used in our paper, including the expansion pipeline, validation modules, evaluation metrics, human evaluation resources, ablation studies, and baseline reproduction package.
 
 ---
 
@@ -51,6 +51,9 @@ ReLTEx/
 │
 ├── ablation_study/
 │   Ablation experiments.
+│
+├── baselines/
+│   Baseline adaptations and reproduction resources.
 │
 └── README.md
 ```
@@ -125,6 +128,22 @@ schema.org/
 ```
 
 Both benchmarks include the original taxonomy, masked evaluation split, generated expansions, and experimental outputs.
+
+---
+
+# Baselines
+
+ReLTEx is compared against five taxonomy expansion methods on both benchmark taxonomies:
+
+- TaxoExpan
+- TEMP
+- TaxoBell
+- CodeTaxo
+- Taxoria
+
+The [`baselines/`](baselines/) directory provides experiment adapters, configurations, evaluation scripts, and reference results.
+
+For reproduction instructions, required external assets, and execution details, see the [Baseline README](baselines/README.md).
 
 ---
 

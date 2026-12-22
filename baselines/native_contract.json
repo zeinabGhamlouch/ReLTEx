@@ -1,0 +1,178 @@
+{
+  "environment": {
+    "development_ids": [
+      "env0009",
+      "env0019",
+      "env0036",
+      "env0037",
+      "env0041",
+      "env0044",
+      "env0069",
+      "env0074",
+      "env0085",
+      "env0099",
+      "env0110",
+      "env0123",
+      "env0132",
+      "env0145",
+      "env0154",
+      "env0169",
+      "env0184",
+      "env0187",
+      "env0195",
+      "env0204"
+    ],
+    "pins": {
+      "codetaxo": {
+        "environment.json": "69a4069df18b5c9ea8c6311c9934b4048ce373b2ef0fafc2eb8cc32314af0380"
+      },
+      "temp": {
+        "visible_inputs.json": "6680e7063bd5d5042fa7756091683dee5c0ae158f7965edfd703c5aec6da8718"
+      },
+      "taxobell": {
+        "visible_inputs.json": "04882427ff773d8b06fd0c7967bcba8657dd81b7e0b67b884eb2eaa071a31ff8"
+      },
+      "taxoexpan": {
+        "development/environment.taxo": "8a8f282547faaccc6fe52de1b4774ff13b97af6866145bcba48b963d3cd0ec92",
+        "development/environment.terms": "623f2441c09a5f4a221d2efeb4322df5feb8d81bdbeb405c42c0c2f0f5bae273",
+        "development/environment.terms.test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "development/environment.terms.train": "bd6f12c882f652ea6bb88bfbc4e1a9d7e77f65cf198b0891eb36b70c8f23a23e",
+        "development/environment.terms.validation": "cb2575da2918b359d006eaa4f6c6e0117dbf0b6539214cfcecaf4d142b0df6cb",
+        "full_seed/environment.taxo": "8a8f282547faaccc6fe52de1b4774ff13b97af6866145bcba48b963d3cd0ec92",
+        "full_seed/environment.terms": "623f2441c09a5f4a221d2efeb4322df5feb8d81bdbeb405c42c0c2f0f5bae273",
+        "full_seed/environment.terms.test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "full_seed/environment.terms.train": "e91e5335e9d568df5883a3abdc1f84c9a7da99a49e1a555ae18aecdeadf068fe",
+        "full_seed/environment.terms.validation": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "taxoria": {
+        "concepts.json": "bccd721edd6b762effaf1564edf82efde501c1c5246b3510fc6f1537a7a43ca4",
+        "edges.json": "d4caf410118905a873838d2e8a59fc43b24a261c0763fa3aa168e101bfe7679a",
+        "manifest.json": "7bc05c77160083ec82c7bfdbfa4fe5c5232227f89855599fa70fecae96096849",
+        "multi_parent.json": "3eed127edaee717a5780685cb3c103d952954bf484ee164c5c915911546fc2e8",
+        "occurrences.json": "35e8fe98fc8f5550dda03e3e5b820587f9fba26b5b5fe3aca3a541a25be40ba0",
+        "seed.json": "1eeafd703b7fcba88efb6119f962780cd4f23ffb447469d192de319a78e792d3",
+        "SHA256SUMS": "4417444d84cbc7847a6e238af4ce8e524fa868a329c94962b79d0e43eb241e22"
+      }
+    }
+  },
+  "schema_org": {
+    "development_ids": [
+      "S0015",
+      "S0045",
+      "S0047",
+      "S0080",
+      "S0082",
+      "S0087",
+      "S0092",
+      "S0100",
+      "S0127",
+      "S0133",
+      "S0145",
+      "S0147",
+      "S0154",
+      "S0157",
+      "S0173",
+      "S0183",
+      "S0193",
+      "S0197",
+      "S0201",
+      "S0230",
+      "S0236",
+      "S0247",
+      "S0252",
+      "S0256",
+      "S0271",
+      "S0276",
+      "S0297",
+      "S0302",
+      "S0312",
+      "S0315",
+      "S0334",
+      "S0336",
+      "S0347",
+      "S0353",
+      "S0404",
+      "S0407",
+      "S0408",
+      "S0412",
+      "S0419",
+      "S0425",
+      "S0448",
+      "S0454",
+      "S0472",
+      "S0475",
+      "S0478",
+      "S0501",
+      "S0508",
+      "S0513",
+      "S0520",
+      "S0521",
+      "S0530",
+      "S0550",
+      "S0562",
+      "S0586",
+      "S0587",
+      "S0596",
+      "S0612",
+      "S0618",
+      "S0632",
+      "S0655",
+      "S0657",
+      "S0663",
+      "S0681",
+      "S0685",
+      "S0702",
+      "S0715",
+      "S0717",
+      "S0721",
+      "S0722",
+      "S0723"
+    ],
+    "pins": {
+      "codetaxo": {
+        "schema_org.json": "918d5eb0a6182c99b3d23e30780ad2b1e23413ff0d7f3c9314b271e75ce350ca"
+      },
+      "temp": {
+        "visible_inputs.json": "f4ed6dc958dd4f5ea053f4265fafd38b00c4ed3559c7527da82b838f5e7aaf68",
+        "development_routes.json": "4fe5cf364e1764379030a5879ae9d608c7969ad61930b3b9e9a88afc38137253",
+        "full_seed_routes.json": "45727b61017d469373e8d8d252301255360b4be6b3a398f6e5815e9f51e46015"
+      },
+      "taxobell": {
+        "graphs.json": "8833537dbbb0c8cc8c0835e862d06d114bc528611df82a3c6e3792912a752339",
+        "candidates.json": "9a1a81151510c5f9f800361206ee39359ebc0774c514563585b754244328b5da",
+        "evaluation_memberships.json": "40709493827273b8eba694a0b53e62a84de8daed91f85f0376acc987cb59aa57"
+      },
+      "taxoexpan": {
+        "development/schema_org.taxo": "471f8932663827a0b821cbe67c8d8b3282d8ce1ff558ff962dc362a6bf93856f",
+        "development/schema_org.terms": "e3be136eabffe2d29aab8532d2e990b8c206f2c46b7ecf14163a156088a91fd9",
+        "development/schema_org.terms.test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "development/schema_org.terms.train": "ca83b799128e51c8e3f970ae2ba13ce60ad7063dba530feaec6b14a483df2977",
+        "development/schema_org.terms.validation": "d8fd2cd760b6f33cabf92618a30bae4ab525c749cc15702cc7cd526dc28420d9",
+        "full_seed/schema_org.taxo": "471f8932663827a0b821cbe67c8d8b3282d8ce1ff558ff962dc362a6bf93856f",
+        "full_seed/schema_org.terms": "e3be136eabffe2d29aab8532d2e990b8c206f2c46b7ecf14163a156088a91fd9",
+        "full_seed/schema_org.terms.test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "full_seed/schema_org.terms.train": "89c46558af03454b621753b855081bc17ed89dab565005f7044e648b941c8bf0",
+        "full_seed/schema_org.terms.validation": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "taxoria": {
+        "concepts.json": "b3625f6e75fb7291a9844b14903ee667b2b8ec48f711724467930b7e6ce9a729",
+        "edges.json": "8ab706bd348a5d92c65afc5fa8f76b0c08071e2c7013968e944611201ee2eee5",
+        "manifest.json": "6b9e8f29d740194b13859f8332435c9d68de41818e8e64ae30b81b8e6772ca42",
+        "multi_parent.json": "5dec61861b334233ca7dca7c74745b2e3a068cba4cabecb1c980028bac82fa3e",
+        "occurrences.json": "7083992bb9f1e1b7139b889754f5777abe4dcd2436f1c0ab3047eb8dd0f40d78",
+        "seed.json": "baad61a42e3e14bb22e15cce9f67f11c5e45ca3bd0e2608172f467a994c4a8da",
+        "SHA256SUMS": "1a3a9073316c81a081eae2b8a08544789ecadaca6ff5eb34260c79a30a761c42"
+      }
+    },
+    "controlled_sidecars": {
+      "temp": {
+        "manifest.json": "d8a9198924e1072a3fb869f9c82a4481ae9b72566cfcc550a163dc6622f25c42"
+      },
+      "taxobell": {
+        "development_triplets.json": "7a8b3f5151730c96951cef771d0ac76c825dd2ef134ea772c1504de86f34e2dd",
+        "full_seed_triplets.json": "f8b2829a3bfacb865401a537b1d37782979cdb716cb682fa4e537c66dbb870ac",
+        "manifest.json": "a8c214b91b2e146102bf952614704af38fd1d4f03c6e8ce79b5753cac8af2995"
+      }
+    }
+  }
+}

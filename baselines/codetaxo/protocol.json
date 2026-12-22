@@ -1,0 +1,183 @@
+{
+  "upstream": {
+    "url": "https://github.com/QingkaiZeng/CodeTaxo-official",
+    "comparison_revision": "9b0c79d660886cd92e164b125a434f93ff6340aa",
+    "historical_revision": null,
+    "license": null,
+    "reference_files": {
+      "src/main.py": "b5bc83a1e271c61a220a92f1d2b1f1996bfdd8b11ca94b0752398581468fd783",
+      "src/CodeTaxoPromptTemp.py": "0f6a26800e1344e8e5561c4f968dc8df72af9a23f37ef8e8f0469807e11ce4f0",
+      "src/CodeTaxoUtils.py": "98b364c396b0009967156b1b87670ac68954cd31b4488bd47163178027154db6",
+      "src/codetaxo.txt": "0ac474933edeb253fb6fcef44a34c121c29bea54cb96616143091d87a9de23b3"
+    },
+    "status": "Selected files match. Whole-checkout historical identity unestablished."
+  },
+  "datasets": {
+    "environment": {
+      "configuration": {
+        "revision": "d4c1c474abcacd32d2a6eda45f9811d38c83e93d",
+        "model": "codellama/CodeLlama-34b-Instruct-hf",
+        "shots": 5,
+        "vllm": "0.8.5",
+        "engine": "V0",
+        "dtype": "bfloat16",
+        "tensor_parallel": 2,
+        "batch": 1,
+        "context": 16384,
+        "output_tokens": 512,
+        "seed": 0,
+        "greedy": true,
+        "filter": "Supervised SimCSE label-only cosine top 50% plus root; ordered demonstrations"
+      },
+      "stages": {
+        "inference": {
+          "entry": "task5c/package/production.py",
+          "sha256": "96e065676f42734e754591423d6f8e0599461282c16a51b1fefa91f30d69a8d0",
+          "arguments": [
+            "run",
+            "{bundle}",
+            "{prompts}",
+            "{output}",
+            "{rankings}",
+            "{encoder_manifest}",
+            "{model_manifest}",
+            "{tokenizer_manifest}",
+            "{smoke_db}",
+            "{smoke_timing}",
+            "{model}",
+            "{tokenizer}"
+          ],
+          "environment": {
+            "VLLM_USE_V1": "0"
+          },
+          "import_roots": []
+        },
+        "freeze": {
+          "entry": "task5c/package/production.py",
+          "sha256": "96e065676f42734e754591423d6f8e0599461282c16a51b1fefa91f30d69a8d0",
+          "arguments": [
+            "freeze",
+            "{bundle}",
+            "{prompts}",
+            "{output}",
+            "{rankings}",
+            "{encoder_manifest}",
+            "{model_manifest}",
+            "{tokenizer_manifest}",
+            "{smoke_db}",
+            "{smoke_timing}",
+            "{frozen}"
+          ],
+          "environment": {
+            "VLLM_USE_V1": "0"
+          },
+          "import_roots": []
+        },
+        "verify": {
+          "entry": "task5c/package/production.py",
+          "sha256": "96e065676f42734e754591423d6f8e0599461282c16a51b1fefa91f30d69a8d0",
+          "arguments": [
+            "verify",
+            "{bundle}",
+            "{prompts}",
+            "{output}",
+            "{rankings}",
+            "{encoder_manifest}",
+            "{model_manifest}",
+            "{tokenizer_manifest}",
+            "{smoke_db}",
+            "{smoke_timing}",
+            "{frozen}"
+          ],
+          "environment": {
+            "VLLM_USE_V1": "0"
+          },
+          "import_roots": []
+        }
+      }
+    },
+    "schema_org": {
+      "configuration": {
+        "revision": "d4c1c474abcacd32d2a6eda45f9811d38c83e93d",
+        "model": "codellama/CodeLlama-34b-Instruct-hf",
+        "shots": 5,
+        "vllm": "0.8.5",
+        "engine": "V0",
+        "dtype": "bfloat16",
+        "tensor_parallel": 2,
+        "batch": 1,
+        "context": 16384,
+        "output_tokens": 512,
+        "seed": 0,
+        "greedy": true,
+        "filter": "Supervised SimCSE label-only cosine top 50% plus root; ordered demonstrations"
+      },
+      "stages": {
+        "inference": {
+          "entry": "task5c/package/production.py",
+          "sha256": "96e065676f42734e754591423d6f8e0599461282c16a51b1fefa91f30d69a8d0",
+          "arguments": [
+            "run",
+            "{bundle}",
+            "{prompts}",
+            "{output}",
+            "{rankings}",
+            "{encoder_manifest}",
+            "{model_manifest}",
+            "{tokenizer_manifest}",
+            "{smoke_db}",
+            "{smoke_timing}",
+            "{model}",
+            "{tokenizer}"
+          ],
+          "environment": {
+            "VLLM_USE_V1": "0"
+          },
+          "import_roots": []
+        },
+        "freeze": {
+          "entry": "task5c/package/production.py",
+          "sha256": "96e065676f42734e754591423d6f8e0599461282c16a51b1fefa91f30d69a8d0",
+          "arguments": [
+            "freeze",
+            "{bundle}",
+            "{prompts}",
+            "{output}",
+            "{rankings}",
+            "{encoder_manifest}",
+            "{model_manifest}",
+            "{tokenizer_manifest}",
+            "{smoke_db}",
+            "{smoke_timing}",
+            "{frozen}"
+          ],
+          "environment": {
+            "VLLM_USE_V1": "0"
+          },
+          "import_roots": []
+        },
+        "verify": {
+          "entry": "task5c/package/production.py",
+          "sha256": "96e065676f42734e754591423d6f8e0599461282c16a51b1fefa91f30d69a8d0",
+          "arguments": [
+            "verify",
+            "{bundle}",
+            "{prompts}",
+            "{output}",
+            "{rankings}",
+            "{encoder_manifest}",
+            "{model_manifest}",
+            "{tokenizer_manifest}",
+            "{smoke_db}",
+            "{smoke_timing}",
+            "{frozen}"
+          ],
+          "environment": {
+            "VLLM_USE_V1": "0"
+          },
+          "import_roots": []
+        }
+      }
+    }
+  }
+}

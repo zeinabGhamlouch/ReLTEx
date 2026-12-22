@@ -1,0 +1,193 @@
+{
+  "upstream": {
+    "url": "https://github.com/liu-zichen/TEMP",
+    "comparison_revision": "490f87b8898d8d859ece99da00e2cae4f91c836e",
+    "historical_revision": null,
+    "license": null,
+    "reference_files": {
+      "temp/models.py": "1a856622dc3536e81140daabf20dc4c6bba3e8dd611b20f8e595771e2298c219",
+      "temp/model.py": "e1118e00f0006cc1d87f5b539dbee77c889b111e06ac05e5709d59d3a31dd894",
+      "temp/trainer.py": "b22f24874871750a1c72cec58c2f1ef2ab0e01799beb7fa139a9f832a2f6b193",
+      "temp/sampler.py": "a893eb8377815d70375f06380eeb7aa1d390e171eee0a7be12b7eb49564955fc"
+    },
+    "status": "Selected files match. Whole-checkout historical identity unestablished."
+  },
+  "datasets": {
+    "environment": {
+      "configuration": {
+        "variant": "TEMP-BERT (No Definition)",
+        "refit_epochs": 58,
+        "model": "google-bert/bert-base-uncased",
+        "scheduler_update_horizon": 770,
+        "selection": "Earliest visible Hit@1 maximum",
+        "ranking": "Max raw route score; ascending stable ID ties",
+        "runtime": {
+          "python": "3.12.16",
+          "torch": "2.11.0+cu128",
+          "transformers": "4.57.6"
+        }
+      },
+      "stages": {
+        "development": {
+          "entry": "development-update-v2/train_development.py",
+          "sha256": "1db53bd8fced60612c06fab65c213a2c2ff80b6c96a55628c4ed184963ba5e0e",
+          "arguments": [
+            "{visible}",
+            "{config}",
+            "{snapshot}",
+            "{output}",
+            "--execute-development"
+          ],
+          "environment": {
+            "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+            "OMP_NUM_THREADS": "4",
+            "WANDB_MODE": "disabled"
+          },
+          "import_roots": [
+            "."
+          ],
+          "required_assets": {
+            "config": "2a4a97969735840613e020ea6fe7fa54ef0d4e21a4ab9843d29fe5c267890e6e",
+            "visible": "6680e7063bd5d5042fa7756091683dee5c0ae158f7965edfd703c5aec6da8718"
+          }
+        },
+        "refit": {
+          "entry": "refit-update-v1/refit.py",
+          "sha256": "178e3ab061e463c88b4b50369ce791831985ac302970ffb52dd9d0e481b30013",
+          "arguments": [
+            "{visible}",
+            "{dev_config}",
+            "{config}",
+            "{development}",
+            "--snapshot",
+            "{snapshot}",
+            "--output",
+            "{output}",
+            "--execute-refit"
+          ],
+          "environment": {
+            "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+            "OMP_NUM_THREADS": "4",
+            "WANDB_MODE": "disabled"
+          },
+          "import_roots": [
+            ".",
+            "development-update-v2"
+          ],
+          "required_assets": {
+            "config": "f0f8c5952d1fdb012e9d09eb440b417a6d6204a48463d7d578eb2b35f50cc417",
+            "visible": "6680e7063bd5d5042fa7756091683dee5c0ae158f7965edfd703c5aec6da8718",
+            "dev_config": "2a4a97969735840613e020ea6fe7fa54ef0d4e21a4ab9843d29fe5c267890e6e"
+          }
+        },
+        "inference": {
+          "entry": "inference-update-v1/inference.py",
+          "sha256": "98faa4a486ce63c3b02482505382bdb8ea8d3982dbe7b90ec5fe899971aab3a0",
+          "arguments": [
+            "{visible}",
+            "{config}",
+            "{refit}",
+            "--output",
+            "{output}",
+            "--execute-inference"
+          ],
+          "environment": {
+            "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+            "OMP_NUM_THREADS": "4",
+            "WANDB_MODE": "disabled"
+          },
+          "import_roots": [
+            ".",
+            "development-update-v2",
+            "refit-update-v1"
+          ],
+          "required_assets": {
+            "config": "3f2e9eeae92a49a0a156128617ab1f439cd95228af42b20bfd2890bd3d42ac88",
+            "visible": "6680e7063bd5d5042fa7756091683dee5c0ae158f7965edfd703c5aec6da8718"
+          }
+        }
+      }
+    },
+    "schema_org": {
+      "configuration": {
+        "variant": "TEMP-BERT (No Definition)",
+        "refit_epochs": 71,
+        "model": "google-bert/bert-base-uncased",
+        "scheduler_update_horizon": 2530,
+        "selection": "Earliest visible Hit@1 maximum",
+        "ranking": "Max raw route score; ascending stable ID ties",
+        "runtime": {
+          "python": "3.12.16",
+          "torch": "2.11.0+cu128",
+          "transformers": "4.57.6"
+        }
+      },
+      "stages": {
+        "development": {
+          "entry": "task3c-v1/develop.py",
+          "sha256": "bc43cb76ff9644eae02dc792cbb964a00fd599fa4dedbaad17ff4166fbd5360d",
+          "arguments": [
+            "{root}",
+            "--output",
+            "{output}",
+            "--authorize-development"
+          ],
+          "environment": {
+            "OMP_NUM_THREADS": "4"
+          },
+          "import_roots": [
+            "task3c-v1",
+            "task3b-v1",
+            "task3a-v1",
+            "implementation",
+            "vendor"
+          ]
+        },
+        "refit": {
+          "entry": "task4-v2/stages.py",
+          "sha256": "709d12463a403efa5ed0c1e59181c7bf32df60b9c7327784804e94b610485ca3",
+          "arguments": [
+            "refit",
+            "{root}",
+            "--output",
+            "{output}",
+            "--authorize"
+          ],
+          "environment": {
+            "OMP_NUM_THREADS": "4"
+          },
+          "import_roots": [
+            "task3c-v1",
+            "task3b-v1",
+            "task3a-v1",
+            "implementation",
+            "vendor"
+          ]
+        },
+        "inference": {
+          "entry": "task4-v2/stages.py",
+          "sha256": "709d12463a403efa5ed0c1e59181c7bf32df60b9c7327784804e94b610485ca3",
+          "arguments": [
+            "inference",
+            "{root}",
+            "--refit-run",
+            "{refit}",
+            "--output",
+            "{output}",
+            "--authorize"
+          ],
+          "environment": {
+            "OMP_NUM_THREADS": "4"
+          },
+          "import_roots": [
+            "task3c-v1",
+            "task3b-v1",
+            "task3a-v1",
+            "implementation",
+            "vendor"
+          ]
+        }
+      }
+    }
+  }
+}

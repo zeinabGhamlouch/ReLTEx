@@ -1,0 +1,222 @@
+{
+  "upstream": {
+    "url": "https://github.com/mickeysjm/TaxoExpan",
+    "comparison_revision": "3e383365019836f6eb4e19063237a6fa4e6c8c74",
+    "historical_revision": null,
+    "license": "Apache-2.0",
+    "reference_files": {
+      "model/model.py": "c1053c34b47d9bd236fd140100d55fc238a659562bec23a4be2fca5003d89a9f",
+      "model/model_zoo.py": "8b0465edb00af0dc3f060d688c33522904bc4fd0ce91c5bfbfbf176fadfd5383",
+      "model/loss.py": "bd57f0eacab9ab7b5c9476c45b8605b02dfcab6e838e1d0919bda86d4596ae65",
+      "data_loader/data_loaders.py": "6a9168c5b5c559b33ffd51982094c5e51e07c0022d90c1b1e9aa7b0c7eaacdcd",
+      "LICENSE.txt": "678967d869ee9a4670a0891ce479413610eda7096a2187b4f4a2df2af5e856f6"
+    },
+    "status": "Selected files match. Whole-checkout historical identity unestablished."
+  },
+  "datasets": {
+    "environment": {
+      "configuration": {
+        "refit_epochs": 27,
+        "inference": "Raw BIM top-1",
+        "internal_embedding_normalization": false,
+        "embedding_dimension": 300,
+        "runtime": {
+          "python": "3.7.12",
+          "torch": "1.4.0+cpu",
+          "dgl": "0.4",
+          "numpy": "1.19.5",
+          "networkx": "2.4",
+          "gensim": "3.8.3"
+        }
+      },
+      "stages": {
+        "development": {
+          "entry": "custom_reproduction/environment/run_pilot.py",
+          "sha256": "98ed2a549379e979092df704b2aee89694ab7b97ced07cc04502cf896a4f1567",
+          "arguments": [],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/environment/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        },
+        "refit": {
+          "entry": "custom_reproduction/environment/refit.py",
+          "sha256": "97790b67a06fd91c5519fad41b9ca6b9d2eb30119a6ba9446018557abf3fd345",
+          "arguments": [],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/environment/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        },
+        "inference": {
+          "entry": "custom_reproduction/environment/score_candidates.py",
+          "sha256": "db479eb3c7252984823afee2e7439c26afee7dff03d31a71afd63778f3dd2098",
+          "arguments": [],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/environment/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        },
+        "incremental": {
+          "entry": "custom_reproduction/environment/mistral_six_runs/infer_incremental.py",
+          "sha256": "0cc04e59d3fd2cbb616a35f315cb6938854b97a9d8f3a67e85c51b169be2128f",
+          "arguments": [],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/environment/mistral_six_runs/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        }
+      }
+    },
+    "schema_org": {
+      "configuration": {
+        "refit_epochs": 7,
+        "inference": "Raw BIM top-1",
+        "internal_embedding_normalization": false,
+        "embedding_dimension": 300,
+        "runtime": {
+          "python": "3.7.12",
+          "torch": "1.4.0+cpu",
+          "dgl": "0.4",
+          "numpy": "1.19.5",
+          "networkx": "2.4",
+          "gensim": "3.8.3"
+        }
+      },
+      "stages": {
+        "development": {
+          "entry": "custom_reproduction/schema_org/task5/develop.py",
+          "sha256": "9a7c4b2d42728c520a6f0111c489e1713a91a561f090bf74699bd99dbeb8a95b",
+          "arguments": [
+            "primary"
+          ],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/schema_org/task5/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        },
+        "refit": {
+          "entry": "custom_reproduction/schema_org/task6/refit.py",
+          "sha256": "b01085e707335f8fc5ff058121474b76e9a92f14d64a18b7f1b22c8e509f267b",
+          "arguments": [],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/schema_org/task6/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        },
+        "fixture": {
+          "entry": "custom_reproduction/schema_org/task7/score.py",
+          "sha256": "67788fe528b0fdf41632ec0db88ba378fd59596fb17c40aee8e94a525c72969b",
+          "arguments": [
+            "fixture"
+          ],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/schema_org/task7/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        },
+        "inference": {
+          "entry": "custom_reproduction/schema_org/task7/score.py",
+          "sha256": "67788fe528b0fdf41632ec0db88ba378fd59596fb17c40aee8e94a525c72969b",
+          "arguments": [
+            "production"
+          ],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/schema_org/task7/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        },
+        "reference-scorer": {
+          "entry": "custom_reproduction/schema_org/task7/score.py",
+          "sha256": "67788fe528b0fdf41632ec0db88ba378fd59596fb17c40aee8e94a525c72969b",
+          "arguments": [
+            "original"
+          ],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/schema_org/task7/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        },
+        "verify-inference": {
+          "entry": "custom_reproduction/schema_org/task7/verify_outputs.py",
+          "sha256": "ae963ce43eaf51b4292360f1eb7915e35929e2ca257fe2bbd32c94c3287bda5c",
+          "arguments": [],
+          "environment": {
+            "CUDA_VISIBLE_DEVICES": "",
+            "DGLBACKEND": "pytorch",
+            "PYTHONHASHSEED": "47",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "DGLDEFAULTDIR": "{root}/custom_reproduction/schema_org/task7/dgl-config"
+          },
+          "import_roots": [
+            "."
+          ]
+        }
+      }
+    }
+  }
+}

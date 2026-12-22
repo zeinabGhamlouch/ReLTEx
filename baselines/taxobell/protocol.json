@@ -1,0 +1,201 @@
+{
+  "upstream": {
+    "url": "https://github.com/sahilmishra0012/TaxoBell",
+    "comparison_revision": "8a7ec9d2090f53fa51ad3440107ea617d006a6e0",
+    "historical_revision": null,
+    "license": null,
+    "reference_files": {
+      "src/model.py": "4181acdd9890d06655e737d54fbe532e97bd2c04fd31734ade996e0045706a87",
+      "src/losses.py": "d6dbe1911b5cb015edd20e5e8e59eae820f4cca42f341c46439c11fc6e417ef8",
+      "src/layers.py": "dd5318e32d92e9d6f7736dc801c47556b0528dbece0133b6db4ed0f39014644e",
+      "src/main.py": "39848d4b0cd5d66fbfc160a29fa1ba2cbe0e728d25b6b98740d539f86be619fd"
+    },
+    "status": "Selected files match. Whole-checkout historical identity unestablished."
+  },
+  "datasets": {
+    "environment": {
+      "configuration": {
+        "variant": "Local No Definition",
+        "refit_epochs": 3,
+        "batch_size": 128,
+        "model": "google-bert/bert-base-uncased",
+        "selection": "Visible BC MRR",
+        "ranking": "Dense BC top-1; ascending canonical ID ties",
+        "runtime": {
+          "python": "3.12.16",
+          "torch": "2.11.0+cu128",
+          "transformers": "4.57.6"
+        }
+      },
+      "stages": {
+        "development": {
+          "entry": "development-update-v1/train_development.py",
+          "sha256": "fbfeb447e4672a01ed562ca3f34888ddeef4cebdfe1e7970f66000a38ca505f4",
+          "arguments": [
+            "--config",
+            "{config}",
+            "--snapshot",
+            "{snapshot}",
+            "--output",
+            "{output}"
+          ],
+          "environment": {
+            "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+            "OMP_NUM_THREADS": "4",
+            "WANDB_MODE": "disabled"
+          },
+          "import_roots": [
+            "."
+          ],
+          "required_assets": {
+            "config": "a08d1bc8267dd552cd1c8a5be398853611d544e8fb7a5736765fa687749b0700"
+          }
+        },
+        "refit": {
+          "entry": "refit-update-v1/train_refit.py",
+          "sha256": "09e5eb112fafd80c463e4edef96e0a07ae970ad60aa07aa1a467badedc8d3579",
+          "arguments": [
+            "--config",
+            "{config}",
+            "--snapshot",
+            "{snapshot}",
+            "--output",
+            "{output}"
+          ],
+          "environment": {
+            "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+            "OMP_NUM_THREADS": "4",
+            "WANDB_MODE": "disabled"
+          },
+          "import_roots": [
+            "."
+          ],
+          "required_assets": {
+            "config": "950a136784f738a006574c174944e85a3004a2abaccc75c1ea93427c3031f703"
+          }
+        },
+        "inference": {
+          "entry": "inference-update-v1/run_inference.py",
+          "sha256": "bd9543c37d7b78bbaf4ce058b381a7e9483297e38befe0cebce5d79269e788e4",
+          "arguments": [
+            "--config",
+            "{config}",
+            "--snapshot",
+            "{snapshot}",
+            "--output",
+            "{output}"
+          ],
+          "environment": {
+            "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+            "OMP_NUM_THREADS": "4",
+            "WANDB_MODE": "disabled"
+          },
+          "import_roots": [
+            "."
+          ],
+          "required_assets": {
+            "config": "9432ce0287a44908b892d80db1b6fca735bfb7730e90f05e28022c47e4c7d84c"
+          }
+        }
+      }
+    },
+    "schema_org": {
+      "configuration": {
+        "variant": "Local No Definition",
+        "refit_epochs": 44,
+        "batch_size": 128,
+        "model": "google-bert/bert-base-uncased",
+        "selection": "Visible BC MRR",
+        "ranking": "Dense BC top-1; ascending canonical ID ties",
+        "runtime": {
+          "python": "3.12.16",
+          "torch": "2.11.0+cu128",
+          "transformers": "4.57.6"
+        }
+      },
+      "stages": {
+        "development": {
+          "entry": "task4/development_gate.py",
+          "sha256": "fe68ce46c1bfc1728ac37ce8af789be4272c0eeac010002f62aa10236d4344fc",
+          "arguments": [
+            "development",
+            "--authorize",
+            "development",
+            "--deployment",
+            "{deployment}",
+            "--tokenizer",
+            "{tokenizer}",
+            "--snapshot",
+            "{snapshot}",
+            "--output",
+            "{output}"
+          ],
+          "environment": {
+            "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+            "OMP_NUM_THREADS": "4",
+            "WANDB_MODE": "disabled"
+          },
+          "import_roots": []
+        },
+        "refit": {
+          "entry": "task5/workflow.py",
+          "sha256": "d9c597bb3ac29cdb6230a9f1ec0d281e311d9d90908602cf08112406050394fc",
+          "arguments": [
+            "refit",
+            "--authorize",
+            "refit",
+            "--deployment",
+            "{deployment}",
+            "--task4",
+            "{task4}",
+            "--development",
+            "{development}",
+            "--snapshot",
+            "{snapshot}",
+            "--tokenizer",
+            "{tokenizer}",
+            "--output",
+            "{output}"
+          ],
+          "environment": {
+            "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+            "OMP_NUM_THREADS": "4",
+            "WANDB_MODE": "disabled"
+          },
+          "import_roots": []
+        },
+        "inference": {
+          "entry": "task5/workflow.py",
+          "sha256": "d9c597bb3ac29cdb6230a9f1ec0d281e311d9d90908602cf08112406050394fc",
+          "arguments": [
+            "inference",
+            "--authorize",
+            "inference",
+            "--deployment",
+            "{deployment}",
+            "--task4",
+            "{task4}",
+            "--development",
+            "{development}",
+            "--snapshot",
+            "{snapshot}",
+            "--tokenizer",
+            "{tokenizer}",
+            "--output",
+            "{output}",
+            "--refit",
+            "{refit}",
+            "--receipt",
+            "{receipt}"
+          ],
+          "environment": {
+            "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+            "OMP_NUM_THREADS": "4",
+            "WANDB_MODE": "disabled"
+          },
+          "import_roots": []
+        }
+      }
+    }
+  }
+}

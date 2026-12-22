@@ -1,0 +1,107 @@
+{
+  "upstream": {
+    "url": "https://github.com/zeinabGhamlouch/Taxoria",
+    "comparison_revision": "bc6a1c26d1c1a5ee2390e0678ffffc9d77592b91",
+    "historical_revision": null,
+    "license": "MIT",
+    "reference_files": {
+      "src/enrich_taxonomy.py": "8d7eba7dcde74a0fcb78fbde8ac9e72f5a38233b7551bf23dc376333014f89da",
+      "LICENSE": "cf60ecd5d7c316906f1e7a0567250658e2d4bc8a4a148d28a051485567dfa3ca"
+    },
+    "status": "Selected files match. Whole-checkout historical identity unestablished."
+  },
+  "datasets": {
+    "environment": {
+      "configuration": {
+        "approved_config_sha256": "689ba1c3a9cec244886773d9d3e67bc6779eeb7e0038e3570f9dc72f5bc5f462",
+        "ollama": "0.30.0",
+        "generator": "mistral:7b-instruct-v0.3-q4_K_M",
+        "manifest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+        "validator": "BAAI/bge-small-en@2275a7bdee235e9b4f01fa73aa60d3311983cfea",
+        "threshold": 0.9,
+        "context": 2048,
+        "max_output_tokens": 1024,
+        "temperature": 0.8,
+        "top_k": 40,
+        "top_p": 0.9,
+        "repeat_penalty": 1.1,
+        "repeat_last_n": 64,
+        "mirostat": 0,
+        "requested_children": 5,
+        "run_seeds": [
+          730001,
+          740003,
+          750007,
+          760009,
+          770011,
+          780013
+        ]
+      },
+      "stages": {
+        "inference": {
+          "entry": "custom_reproduction/runner.py",
+          "sha256": "b87fa922e2bf057eae93add97b2cb442673e3da06afbcd08540549e7eb83477f",
+          "arguments": [
+            "environment",
+            "{round}",
+            "{config}",
+            "{output}"
+          ],
+          "environment": {},
+          "import_roots": [
+            "custom_reproduction"
+          ],
+          "required_assets": {
+            "config": "689ba1c3a9cec244886773d9d3e67bc6779eeb7e0038e3570f9dc72f5bc5f462"
+          }
+        }
+      }
+    },
+    "schema_org": {
+      "configuration": {
+        "approved_config_sha256": "689ba1c3a9cec244886773d9d3e67bc6779eeb7e0038e3570f9dc72f5bc5f462",
+        "ollama": "0.30.0",
+        "generator": "mistral:7b-instruct-v0.3-q4_K_M",
+        "manifest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+        "validator": "BAAI/bge-small-en@2275a7bdee235e9b4f01fa73aa60d3311983cfea",
+        "threshold": 0.9,
+        "context": 2048,
+        "max_output_tokens": 1024,
+        "temperature": 0.8,
+        "top_k": 40,
+        "top_p": 0.9,
+        "repeat_penalty": 1.1,
+        "repeat_last_n": 64,
+        "mirostat": 0,
+        "requested_children": 5,
+        "run_seeds": [
+          730001,
+          740003,
+          750007,
+          760009,
+          770011,
+          780013
+        ]
+      },
+      "stages": {
+        "inference": {
+          "entry": "custom_reproduction/runner.py",
+          "sha256": "b87fa922e2bf057eae93add97b2cb442673e3da06afbcd08540549e7eb83477f",
+          "arguments": [
+            "schema",
+            "{round}",
+            "{config}",
+            "{output}"
+          ],
+          "environment": {},
+          "import_roots": [
+            "custom_reproduction"
+          ],
+          "required_assets": {
+            "config": "689ba1c3a9cec244886773d9d3e67bc6779eeb7e0038e3570f9dc72f5bc5f462"
+          }
+        }
+      }
+    }
+  }
+}
