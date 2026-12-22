@@ -168,11 +168,9 @@ Evaluation_metrics/
 
 ### Human Evaluation
 
-```
-human_eval_samples/
-```
+The [human_eval_samples/](human_eval_samples/) directory contains the human evaluation samples, individual annotations, majority-vote results, and scripts for computing Fleiss' kappa and bootstrap confidence intervals.
 
-Contains anonymized samples used for manual assessment of generated taxonomies.
+See the [human evaluation README](human_eval_samples/README.md) for reproduction instructions.
 
 ---
 
