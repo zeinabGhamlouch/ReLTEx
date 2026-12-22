@@ -1,21 +1,33 @@
-# Asset access and redistribution
+# Data and External Resources
 
-The code package includes adapters and numerical reference results. Obtain upstream code, model weights, and experiment artifacts separately under their applicable terms.
+## Datasets
 
-## Data and replay access
+- **SemEval-2016 Environment:** [TExEval-2 data and tools](https://alt.qcri.org/semeval2016/task13/index.php?id=data-and-tools).
+- **Schema.org:** [Schema.org vocabulary](https://schema.org/), licensed under [CC BY-SA 3.0](https://schema.org/docs/terms.html).
 
-- **Environment.** Obtain the upstream taxonomy from the SemEval-2016 Task 13 English test archive. It identifies Environment as EuroVoc-derived. The organizer’s download does not by itself establish the rights for this exact prepared mask, reference, or derived predictions. [TExEval-2 data and tools](https://alt.qcri.org/semeval2016/task13/index.php?id=data-and-tools)
-- **Schema.org.** The published vocabulary is licensed under CC BY-SA 3.0. Preserve attribution and applicable share-alike terms for derivatives. The exact source release of the prepared experiment is unresolved. [Schema.org terms](https://schema.org/docs/terms.html)
-- **Controlled artifacts.** The replay bundle contains visible DAGs, frozen placements, gold relations, and numerical reference evidence. Native execution needs a separate visible-input bundle. The public datasets cannot reproduce the historical candidate pools. Redistribution of the exact prepared artifacts and predictions is unresolved.
+The frozen candidate pools, predictions, and evaluation references are not currently distributed in this package due to unresolved redistribution permissions.
 
-## Source and model acquisition
+## Baseline Implementations
 
-Fetch upstream source into a separate checkout at the comparison revision in the method’s `protocol.json`. Then run `python -B baselines/execute.py METHOD verify-upstream --checkout CHECKOUT`. The command verifies selected source files. A matching historical revision for every file has not been established.
+| Baseline | Original implementation |
+|---|---|
+| TaxoExpan | [GitHub](https://github.com/mickeysjm/TaxoExpan) |
+| TEMP | [GitHub](https://github.com/liu-zichen/TEMP) |
+| TaxoBell | [GitHub](https://github.com/sahilmishra0012/TaxoBell) |
+| CodeTaxo | [GitHub](https://github.com/QingkaiZeng/CodeTaxo-official) |
+| Taxoria | [GitHub](https://github.com/zeinabGhamlouch/Taxoria) |
 
-- **TaxoExpan and Taxoria.** The checked upstream copies use Apache-2.0 and MIT respectively. Preserve their copyright notices and applicable license terms when redistributing covered source. [TaxoExpan](https://github.com/mickeysjm/TaxoExpan) · [Taxoria](https://github.com/zeinabGhamlouch/Taxoria)
-- **TEMP, TaxoBell, and CodeTaxo.** A repository-wide redistribution license was not established for the checked source snapshots. Obtain the upstream files and the historical deployment modules separately under applicable permissions. [TEMP](https://github.com/liu-zichen/TEMP) · [TaxoBell](https://github.com/sahilmishra0012/TaxoBell) · [CodeTaxo](https://github.com/QingkaiZeng/CodeTaxo-official)
-- **Evaluation encoder.** Obtain `BAAI/bge-small-en-v1.5` at `5c38ec7c405ec4b44b94cc5a9bb96e735b38267a`. Verify its files against the replay manifest. Taxoria’s validator uses a separate BGE model. [Pinned SoftRecall encoder](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a)
-- **TaxoExpan assets.** Obtain the 300-dimensional fastText binary or verified derived features. The accepted extraction binary SHA-256 is `14c7167b130056944cbdc37b7451f055867fe9a4e3fed3bbc1ecc0e74f6763ca`. The Schema.org refit checkpoint SHA-256 is `5b6e866d6896f92bfb9ff11120815110c593b8fcc9b7f2dc218ff0281a5cf654`. Obtain the selected checkpoints, accepted feature extraction or frozen vectors, and a legacy environment with Python 3.7.12, DGL 0.4, and PyTorch 1.4.0+cpu. The crawl vectors are CC BY-SA 3.0. [FastText crawl vectors](https://fasttext.cc/docs/en/crawl-vectors.html)
-- **TEMP and TaxoBell assets.** TEMP Environment records BERT at `86b5e0934494bd15c9632b12f734a8a67f723594`. Check the tokenizer and model inventories for every run. Obtain the matching weights and refit receipts. Schema.org TEMP also needs the deployed no-definition serializer and padding/parity modules. Schema.org TaxoBell needs the accepted triplets, BERT tokenizer, and BC scoring runtime. Checkpoint receipts do not provide the weights. [Recorded BERT snapshot](https://huggingface.co/google-bert/bert-base-uncased/tree/86b5e0934494bd15c9632b12f734a8a67f723594)
-- **CodeTaxo assets.** Acquire CodeLlama at the protocol revision under its model terms. Use the accepted five-shot prompt builder and strict resolver. The exact historical supervised SimCSE snapshot is unresolved. The sealed prompts and matching receipts provide an alternative to regenerating them. [CodeLlama](https://huggingface.co/codellama/CodeLlama-34b-Instruct-hf) · [Supervised SimCSE](https://huggingface.co/princeton-nlp/sup-simcse-bert-base-uncased)
-- **Taxoria assets.** Obtain the pinned Ollama Mistral manifest and blobs and the original BGE validator snapshot. Use the exact authorized configuration and validate the native runtime’s isolation and serving preflight. [Ollama Mistral](https://ollama.com/library/mistral:7b-instruct-v0.3-q4_K_M) · [Taxoria validator](https://huggingface.co/BAAI/bge-small-en/tree/2275a7bdee235e9b4f01fa73aa60d3311983cfea)
+Upstream implementations are not included and remain subject to their respective licensing terms. Verified source revisions are provided in the corresponding `protocol.json` files where available.
+
+## External Models and Dependencies
+
+| Method | Required resources |
+|---|---|
+| TaxoExpan | [FastText embeddings](https://fasttext.cc/docs/en/crawl-vectors.html), DGL 0.4, PyTorch 1.4.0 |
+| TEMP | [BERT-base-uncased](https://huggingface.co/google-bert/bert-base-uncased) |
+| TaxoBell | BERT-based models and BC scoring runtime |
+| CodeTaxo | [CodeLlama-34B-Instruct](https://huggingface.co/codellama/CodeLlama-34b-Instruct-hf), [SimCSE](https://huggingface.co/princeton-nlp/sup-simcse-bert-base-uncased) |
+| Taxoria | [Mistral-7B-Instruct](https://ollama.com/library/mistral:7b-instruct-v0.3-q4_K_M), [BGE-small-en](https://huggingface.co/BAAI/bge-small-en/tree/2275a7bdee235e9b4f01fa73aa60d3311983cfea) |
+| SoftRecall evaluation | [BGE-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a) |
+
+See the individual baseline directories and [execution instructions](EXECUTION.md) for experimental configurations and additional dependencies.
