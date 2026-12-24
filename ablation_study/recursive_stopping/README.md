@@ -9,4 +9,4 @@ Adaptive stopping is disabled while retaining classifier-based validation and th
 - `no_stopping_tree.json`: Expanded taxonomy without adaptive stopping.
 - `lite_results/`: Aggregate LITE evaluation results using Llama3.2, Qwen3, and DeepSeek-R1.
 
-Scores are aggregated over valid judgments. The ablation uses the structured LITE evaluation protocol, which differs from the historical evaluation protocol.
+Scores are aggregated over valid judgments. The ablation uses the structured LITE evaluation protocol.
