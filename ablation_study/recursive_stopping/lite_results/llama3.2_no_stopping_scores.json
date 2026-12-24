@@ -1,0 +1,23 @@
+{
+  "HRE_HRI": {
+    "metric": "HRE_HRI",
+    "file": "lite_llama3.2_full.json",
+    "average_score": 7.588490725126475,
+    "num_scores": 4744,
+    "num_prompts": 2380
+  },
+  "HRR": {
+    "metric": "HRR",
+    "file": "lite_llama3.2_full.json",
+    "average_score": 8.205851063829786,
+    "num_scores": 6392,
+    "num_prompts": 2171
+  },
+  "SCA": {
+    "metric": "SCA",
+    "file": "lite_llama3.2_full.json",
+    "average_score": 7.611008039579469,
+    "num_scores": 6468,
+    "num_prompts": 816
+  }
+}

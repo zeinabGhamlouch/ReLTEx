@@ -1,0 +1,23 @@
+{
+  "HRE_HRI": {
+    "metric": "HRE_HRI",
+    "file": "lite_qwen3_no_stopping_full.json",
+    "average_score": 8.072573839662446,
+    "num_scores": 4740,
+    "num_prompts": 2380
+  },
+  "HRR": {
+    "metric": "HRR",
+    "file": "lite_qwen3_no_stopping_full.json",
+    "average_score": 6.163036714374611,
+    "num_scores": 6428,
+    "num_prompts": 2171
+  },
+  "SCA": {
+    "metric": "SCA",
+    "file": "lite_qwen3_no_stopping_full.json",
+    "average_score": 6.949938003719777,
+    "num_scores": 6452,
+    "num_prompts": 816
+  }
+}
